@@ -15,3 +15,8 @@
 - Error found when reviewing the 10 largest S1 losses: two BoE events (2016-03-17, 2022-11-03) were eligible although the FOMC announced at 14:00 New York the day before, in a clock-change week, exactly at the 14:00 London snapshot. Under the strict rule (announcement after the snapshot) the FOMC statement fell outside the window, so no overlap was flagged, but the window's realized move includes the FOMC reaction.
 - Correction: an announcement at the snapshot time counts as inside the window (snapshot <= announcement <= expiry). D6(b) already treats such FOMC events as ambiguous and excludes them; this makes the overlap check consistent with that, excluding the other bank's event too (D6(c)). Conservative: it can only exclude events. Unit test added.
 - All results from Phase 4 on are recomputed with the correction.
+
+## 2026-11-27: Clarifications for the luck checks (roadmap 15), set before they were run
+- Placebo: each FOMC meeting's three pair-events share one random placebo date, drawn from days clean in all three pairs (same weekday, within +-60 business days); if none exists, each pair draws its own. Placebo days get their own 60-business-day baseline, computed exactly as for events. Statistics: mean EP / base IV and mean S1 P&L (bp) per bank (FOMC pooled), primary convention; p = share of 1,000 repetitions >= the actual value.
+- Year bootstrap (15.2): resample calendar years with replacement, keeping all events of a year, 10,000 draws.
+- Trial log rewritten in the roadmap's 15.1 format (trial_id, date_run, description, snapshot, baseline_stat, cost_multiplier, exclusions, n_trades, mean_pnl, sharpe_per_trade).
