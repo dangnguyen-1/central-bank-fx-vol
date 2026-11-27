@@ -24,3 +24,13 @@
 ## US data releases (data/external/us_releases.csv)
 - Built by src/calendars_us.py on 2026-11-27 from the BLS archive pages for the Employment Situation (bls.gov/bls/news-release/empsit.htm) and CPI (bls.gov/bls/news-release/cpi.htm). bls.gov blocks scripts (HTTP 403), so both pages were saved from a browser into data/raw/bls/ (not committed). Release dates are taken from the archive file names (empsit_MMDDYYYY, cpi_MMDDYYYY), so they are actual release dates, including shutdown delays; cancelled releases do not appear.
 - 484 releases, 08:30 New York. 12 of each per year 2007-2024. 2025: no payrolls release in October (September report delayed to 2025-11-20, October report cancelled) and no CPI release in November (September CPI released 2025-10-24, October CPI cancelled). 2026: January-November (frozen end date 2026-11-17).
+
+## Cleaning and checks (src/clean.py, roadmap 9.1-9.5), run 2026-11-27
+- 33 tickers -> data/interim/daily_clean.parquet: 5,273 weekdays (2006-09-01 to 2026-11-17). No weekend rows in vol/spot tabs; 2,058 BFIX weekend rows dropped.
+- Units (9.2): EURUSD 0.96-1.60, USDJPY 75.8-163.9, GBPUSD 1.07-2.11; JPY F100 in yen per dollar, matching USDJPY spot (no inversion). Vols in vol points.
+- PX_LAST vs bid-ask mid (9.3): median |mid - PX_LAST| = 0 for all 24 vol series; PX_LAST is the mid (D9 holds as written).
+- Bid-ask (9.4): no bid > ask, no non-positive values. Zero width on under 1.4% of days; width unchanged from the previous day on 10-30% of days (below 50%), so quotes are treated as genuine, not indicative.
+- BFIX no-fixing rule (D3): 33 weekdays after BFIX begins (2007-02-28) set missing: 12 x 1 January, 7 x 25 December, plus 26 December, 2 January and Easter dates. BFIX missing before 2007-02-28 (start of the series).
+- BFIX vs previous New York close > 2% (9.3): 52 pair-days, all major market events on inspection (Lehman 2008-09-15, Brexit result 2016-06-24, BoJ surprise easings 2013-04-04, 2014-10-31, 2016-01-29, BoJ YCC change 2022-12-20, yen interventions 2010-2011, 2015-08-24, March 2020, UK mini-budget 2022-09-23, 2024-08-05, 2025-04-03). Kept.
+- Stale values (9.4): runs of 3+ identical PX_LAST under 2% of days for overnight vols. Runs over 5 days cut to their first value: largest in gbpusd_2w (80 days each source); overnight: usdjpy 21-24, gbpusd 5-12, eurusd 0.
+- Outliers (9.4, 9.5): 486 candidates with robust |z| > 6 saved to data/interim/outlier_candidates.csv. Not removed yet: the removal rule needs all four bank calendars (no event in the window). To be done after the BoJ and BoE calendars are built.
