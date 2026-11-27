@@ -53,3 +53,9 @@
 - data/external/meetings.csv: 800 rows (FOMC 158 scheduled + 12 unscheduled; ECB 194 + 4; BoE 201 + 4; BoJ 217 + 10). announce_time_ny / announce_date_ny converted with zoneinfo: BoE 07:00 NY (08:00 in clock-change weeks), ECB 07:45 / 08:15 (08:45 / 09:15 in clock-change weeks), BoJ 22:00-23:00 NY on the previous day.
 - Holidays (D6(f)): TARGET (holidays package, XECB) 120 days; England (GB, ENG) 180; Japan (JP) national holidays plus Tokyo bank holidays on 31 December, 2 and 3 January, 418 in total. The bank holidays are added because the Tokyo market is closed on them although they are not national holidays.
 - data/external/london_snap_ny_time.csv: 18:00 London in New York time for each weekday; 13:00 normally, 14:00 on 280 clock-change weekdays, 17:00 on Fridays (roadmap 3.2).
+
+## Time-convention test (src/friday_test.py, roadmap 9.6), run 2026-11-27
+- Ordinary weeks: EURUSD 275, USDJPY 213, GBPUSD 256 (of 1,017). All 60 pair-years had at least 3.
+- Ratio of mean Friday to mean Monday-Thursday London-close overnight vol: median 0.612 across pairs and years (IQR 0.587-0.642); by pair EURUSD 0.608, GBPUSD 0.611, USDJPY 0.627. 58 of 60 pair-years below 0.75; highest USDJPY 2014 (0.782) and 2008 (0.754); none at or above 0.85.
+- DECISION (pre-registered rule): calendar-day convention (tau = 1/365) primary; business-day results reported alongside (D4).
+- The ratio is slightly above the pure calendar-day value of 0.577 (sqrt(1/3)), consistent with some weekend variance. It does not support the Bloomberg help desk remark that Friday overnight vols are elevated relative to midweek.

@@ -64,3 +64,6 @@ PLACEBO_RUNS = 1_000
 PLACEBO_WINDOW_BDAYS = 60
 ALPHA = 0.05
 RANDOM_SEED = 42
+
+# --- Primary time convention (set by src/friday_test.py on 2026-11-27: median ratio 0.612) ---
+PRIMARY_TAU = "cal"   # "cal" = 1/365 per calendar day; "bus" = 1/252 per business day
