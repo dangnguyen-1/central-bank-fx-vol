@@ -48,3 +48,8 @@
 - info_meeting: Outlook Report released at the meeting (April and October to 2015, interim assessments in January and July not counted; January, April, July, October from 2016). For 2006-2009 and 2026 by the same month rule.
 - Times: stated by the BoJ in statement titles for 139 meetings; 12:00 JST otherwise (roadmap 8.1: any Tokyo-daytime release falls inside the option window).
 - Year pages write dates with &nbsp; entities; decoded before parsing.
+
+## Combined calendar, holidays and snapshot clock (src/calendars_combine.py)
+- data/external/meetings.csv: 800 rows (FOMC 158 scheduled + 12 unscheduled; ECB 194 + 4; BoE 201 + 4; BoJ 217 + 10). announce_time_ny / announce_date_ny converted with zoneinfo: BoE 07:00 NY (08:00 in clock-change weeks), ECB 07:45 / 08:15 (08:45 / 09:15 in clock-change weeks), BoJ 22:00-23:00 NY on the previous day.
+- Holidays (D6(f)): TARGET (holidays package, XECB) 120 days; England (GB, ENG) 180; Japan (JP) national holidays plus Tokyo bank holidays on 31 December, 2 and 3 January, 418 in total. The bank holidays are added because the Tokyo market is closed on them although they are not national holidays.
+- data/external/london_snap_ny_time.csv: 18:00 London in New York time for each weekday; 13:00 normally, 14:00 on 280 clock-change weekdays, 17:00 on Fridays (roadmap 3.2).

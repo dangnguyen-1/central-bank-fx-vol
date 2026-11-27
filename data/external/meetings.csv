@@ -1,0 +1,801 @@
+bank,decision_date,announce_time_local,local_tz,announce_time_ny,announce_date_ny,scheduled,info_meeting,press_conference,notes,source_url
+BoE,2006-09-07,12:00,Europe/London,07:00,2006-09-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2006-09-08,12:37,Asia/Tokyo,23:37,2006-09-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2006/index.htm
+BoE,2006-10-05,12:00,Europe/London,07:00,2006-10-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2006-10-05,13:45,Europe/Berlin,07:45,2006-10-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2006/html/index_include.en.html
+BoJ,2006-10-13,12:47,Asia/Tokyo,23:47,2006-10-12,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2006/index.htm
+BoJ,2006-10-31,12:47,Asia/Tokyo,22:47,2006-10-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2006/index.htm
+ECB,2006-11-02,13:45,Europe/Berlin,07:45,2006-11-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2006/html/index_include.en.html
+BoE,2006-11-09,12:00,Europe/London,07:00,2006-11-09,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2006-11-16,12:24,Asia/Tokyo,22:24,2006-11-15,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2006/index.htm
+BoE,2006-12-07,12:00,Europe/London,07:00,2006-12-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2006-12-07,13:45,Europe/Berlin,07:45,2006-12-07,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2006/html/index_include.en.html
+BoJ,2006-12-19,12:26,Asia/Tokyo,22:26,2006-12-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2006/index.htm
+BoE,2007-01-11,12:00,Europe/London,07:00,2007-01-11,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-01-11,13:45,Europe/Berlin,07:45,2007-01-11,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-01-18,13:05,Asia/Tokyo,23:05,2007-01-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+FOMC,2007-01-31,14:15,America/New_York,14:15,2007-01-31,Y,N,N,January 30-31 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070131a.htm
+BoE,2007-02-08,12:00,Europe/London,07:00,2007-02-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-02-08,13:45,Europe/Berlin,07:45,2007-02-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-02-21,14:19,Asia/Tokyo,00:19,2007-02-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2007-03-08,12:00,Europe/London,07:00,2007-03-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-03-08,13:45,Europe/Berlin,07:45,2007-03-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-03-20,12:40,Asia/Tokyo,23:40,2007-03-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+FOMC,2007-03-21,14:15,America/New_York,14:15,2007-03-21,Y,N,N,March 20-21 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070321a.htm
+BoE,2007-04-05,12:00,Europe/London,07:00,2007-04-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2007-04-10,12:48,Asia/Tokyo,23:48,2007-04-09,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+ECB,2007-04-12,13:45,Europe/Berlin,07:45,2007-04-12,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-04-27,14:07,Asia/Tokyo,01:07,2007-04-27,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+FOMC,2007-05-09,14:15,America/New_York,14:15,2007-05-09,Y,N,N,May 9 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070509a.htm
+BoE,2007-05-10,12:00,Europe/London,07:00,2007-05-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-05-10,13:45,Europe/Berlin,07:45,2007-05-10,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-05-17,12:41,Asia/Tokyo,23:41,2007-05-16,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+ECB,2007-06-06,13:45,Europe/Berlin,07:45,2007-06-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoE,2007-06-07,12:00,Europe/London,07:00,2007-06-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2007-06-15,12:18,Asia/Tokyo,23:18,2007-06-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+FOMC,2007-06-28,14:15,America/New_York,14:15,2007-06-28,Y,N,N,June 27-28 Meeting - 2007 (no statement link on the yearly page; added manually); time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070628a.htm
+BoE,2007-07-05,12:00,Europe/London,07:00,2007-07-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-07-05,13:45,Europe/Berlin,07:45,2007-07-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-07-12,12:55,Asia/Tokyo,23:55,2007-07-11,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2007-08-02,12:00,Europe/London,07:00,2007-08-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-08-02,13:45,Europe/Berlin,07:45,2007-08-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+FOMC,2007-08-07,14:15,America/New_York,14:15,2007-08-07,Y,N,N,August 7 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070807a.htm
+FOMC,2007-08-10,14:15,America/New_York,14:15,2007-08-10,N,N,N,August 10 Conference Call - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070810a.htm
+FOMC,2007-08-17,14:15,America/New_York,14:15,2007-08-17,N,N,N,August 16 Conference Call - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070817b.htm
+BoJ,2007-08-23,12:35,Asia/Tokyo,23:35,2007-08-22,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2007-09-06,12:00,Europe/London,07:00,2007-09-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-09-06,13:45,Europe/Berlin,07:45,2007-09-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+FOMC,2007-09-18,14:15,America/New_York,14:15,2007-09-18,Y,N,N,September 18 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20070918a.htm
+BoJ,2007-09-19,13:21,Asia/Tokyo,00:21,2007-09-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2007-10-04,12:00,Europe/London,07:00,2007-10-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-10-04,13:45,Europe/Berlin,07:45,2007-10-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-10-11,13:32,Asia/Tokyo,00:32,2007-10-11,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoJ,2007-10-31,12:42,Asia/Tokyo,23:42,2007-10-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+FOMC,2007-10-31,14:15,America/New_York,14:15,2007-10-31,Y,N,N,October 30-31 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20071031a.htm
+BoE,2007-11-08,12:00,Europe/London,07:00,2007-11-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-11-08,13:45,Europe/Berlin,07:45,2007-11-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+BoJ,2007-11-13,12:29,Asia/Tokyo,22:29,2007-11-12,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2007-12-06,12:00,Europe/London,07:00,2007-12-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2007-12-06,13:45,Europe/Berlin,07:45,2007-12-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2007/html/index_include.en.html
+FOMC,2007-12-11,14:15,America/New_York,14:15,2007-12-11,Y,N,N,December 11 Meeting - 2007; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20071211a.htm
+BoJ,2007-12-20,12:51,Asia/Tokyo,22:51,2007-12-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2007/index.htm
+BoE,2008-01-10,12:00,Europe/London,07:00,2008-01-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-01-10,13:45,Europe/Berlin,07:45,2008-01-10,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-01-22,12:19,Asia/Tokyo,22:19,2008-01-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-01-22,14:15,America/New_York,14:15,2008-01-22,N,N,N,January 21 Conference Call - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080122b.htm
+FOMC,2008-01-30,14:15,America/New_York,14:15,2008-01-30,Y,N,N,January 29-30 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080130a.htm
+BoE,2008-02-07,12:00,Europe/London,07:00,2008-02-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-02-07,13:45,Europe/Berlin,07:45,2008-02-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-02-15,12:51,Asia/Tokyo,22:51,2008-02-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-03-06,12:00,Europe/London,07:00,2008-03-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-03-06,13:45,Europe/Berlin,07:45,2008-03-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-03-07,12:52,Asia/Tokyo,22:52,2008-03-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-03-11,14:15,America/New_York,14:15,2008-03-11,N,N,N,March 10 Conference Call - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080311a.htm
+FOMC,2008-03-18,14:15,America/New_York,14:15,2008-03-18,Y,N,N,March 18 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080318a.htm
+BoJ,2008-04-09,12:24,Asia/Tokyo,23:24,2008-04-08,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-04-10,12:00,Europe/London,07:00,2008-04-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-04-10,13:45,Europe/Berlin,07:45,2008-04-10,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-04-30,13:28,Asia/Tokyo,00:28,2008-04-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-04-30,14:15,America/New_York,14:15,2008-04-30,Y,N,N,April 29-30 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080430a.htm
+BoE,2008-05-08,12:00,Europe/London,07:00,2008-05-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-05-08,13:45,Europe/Berlin,07:45,2008-05-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-05-20,12:04,Asia/Tokyo,23:04,2008-05-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-06-05,12:00,Europe/London,07:00,2008-06-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-06-05,13:45,Europe/Berlin,07:45,2008-06-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-06-13,12:23,Asia/Tokyo,23:23,2008-06-12,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-06-25,14:15,America/New_York,14:15,2008-06-25,Y,N,N,June 24-25 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080625a.htm
+ECB,2008-07-03,13:45,Europe/Berlin,07:45,2008-07-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoE,2008-07-10,12:00,Europe/London,07:00,2008-07-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2008-07-15,13:34,Asia/Tokyo,00:34,2008-07-15,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-08-05,14:15,America/New_York,14:15,2008-08-05,Y,N,N,August 5 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080805a.htm
+BoE,2008-08-07,12:00,Europe/London,07:00,2008-08-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-08-07,13:45,Europe/Berlin,07:45,2008-08-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-08-19,12:30,Asia/Tokyo,23:30,2008-08-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-09-04,12:00,Europe/London,07:00,2008-09-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-09-04,13:45,Europe/Berlin,07:45,2008-09-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+FOMC,2008-09-16,14:15,America/New_York,14:15,2008-09-16,Y,N,N,September 16 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20080916a.htm
+BoJ,2008-09-17,12:47,Asia/Tokyo,23:47,2008-09-16,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoJ,2008-09-18,16:00,Asia/Tokyo,03:00,2008-09-18,N,N,Y,Coordinated central bank action on US dollar funding (Lehman crisis); verify.,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoJ,2008-09-29,23:00,Asia/Tokyo,10:00,2008-09-29,N,N,Y,Coordinated expansion of US dollar funding operations; verify.,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+ECB,2008-10-02,13:45,Europe/Berlin,07:45,2008-10-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-10-07,12:58,Asia/Tokyo,23:58,2008-10-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-10-08,12:00,Europe/London,07:00,2008-10-08,N,N,N,"Coordinated interest rate cut with other central banks; in the voting spreadsheet, relabelled unscheduled",https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-10-08,13:00,Europe/Berlin,07:00,2008-10-08,N,N,N,"Coordinated interest rate cut with other central banks (ECB press release 8 October 2008); listed among ECB decisions, relabelled unscheduled",https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+FOMC,2008-10-08,07:00,America/New_York,07:00,2008-10-08,N,N,N,October 7 Conference Call - 2008,https://www.federalreserve.gov/newsevents/pressreleases/monetary20081008a.htm
+BoJ,2008-10-14,21:38,Asia/Tokyo,08:38,2008-10-14,N,N,Y,Coordinated measures on US dollar funding; verify.,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+FOMC,2008-10-29,14:15,America/New_York,14:15,2008-10-29,Y,N,N,October 28-29 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20081029a.htm
+BoJ,2008-10-31,13:58,Asia/Tokyo,00:58,2008-10-31,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-11-06,12:00,Europe/London,07:00,2008-11-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-11-06,13:45,Europe/Berlin,07:45,2008-11-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+BoJ,2008-11-21,12:34,Asia/Tokyo,22:34,2008-11-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoJ,2008-12-02,14:34,Asia/Tokyo,00:34,2008-12-02,N,N,Y,Extraordinary meeting (corporate financing measures); verify.,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2008-12-04,12:00,Europe/London,07:00,2008-12-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2008-12-04,13:45,Europe/Berlin,07:45,2008-12-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2008/html/index_include.en.html
+FOMC,2008-12-16,14:15,America/New_York,14:15,2008-12-16,Y,N,N,December 15-16 Meeting - 2008; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm
+BoJ,2008-12-19,14:05,Asia/Tokyo,00:05,2008-12-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2008/index.htm
+BoE,2009-01-08,12:00,Europe/London,07:00,2009-01-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-01-15,13:45,Europe/Berlin,07:45,2009-01-15,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-01-22,13:43,Asia/Tokyo,23:43,2009-01-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-01-28,14:15,America/New_York,14:15,2009-01-28,Y,N,N,January 27-28 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090128a.htm
+BoE,2009-02-05,12:00,Europe/London,07:00,2009-02-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-02-05,13:45,Europe/Berlin,07:45,2009-02-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-02-19,13:52,Asia/Tokyo,23:52,2009-02-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2009-03-05,12:00,Europe/London,07:00,2009-03-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-03-05,13:45,Europe/Berlin,07:45,2009-03-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-03-18,12:27,Asia/Tokyo,23:27,2009-03-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-03-18,14:15,America/New_York,14:15,2009-03-18,Y,N,N,March 17-18 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090318a.htm
+ECB,2009-04-02,13:45,Europe/Berlin,07:45,2009-04-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-04-07,12:22,Asia/Tokyo,23:22,2009-04-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2009-04-09,12:00,Europe/London,07:00,2009-04-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2009-04-29,14:15,America/New_York,14:15,2009-04-29,Y,N,N,April 28-29 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090429a.htm
+BoJ,2009-04-30,13:37,Asia/Tokyo,00:37,2009-04-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2009-05-07,12:00,Europe/London,07:00,2009-05-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-05-07,13:45,Europe/Berlin,07:45,2009-05-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-05-22,12:33,Asia/Tokyo,23:33,2009-05-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2009-06-04,12:00,Europe/London,07:00,2009-06-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-06-04,13:45,Europe/Berlin,07:45,2009-06-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-06-16,12:34,Asia/Tokyo,23:34,2009-06-15,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-06-24,14:15,America/New_York,14:15,2009-06-24,Y,N,N,June 23-24 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090624a.htm
+ECB,2009-07-02,13:45,Europe/Berlin,07:45,2009-07-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoE,2009-07-09,12:00,Europe/London,07:00,2009-07-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2009-07-15,13:35,Asia/Tokyo,00:35,2009-07-15,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2009-08-06,12:00,Europe/London,07:00,2009-08-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-08-06,13:45,Europe/Berlin,07:45,2009-08-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-08-11,11:51,Asia/Tokyo,22:51,2009-08-10,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-08-12,14:15,America/New_York,14:15,2009-08-12,Y,N,N,August 11-12 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090812a.htm
+ECB,2009-09-03,13:45,Europe/Berlin,07:45,2009-09-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoE,2009-09-10,12:00,Europe/London,07:00,2009-09-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2009-09-17,12:39,Asia/Tokyo,23:39,2009-09-16,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-09-23,14:15,America/New_York,14:15,2009-09-23,Y,N,N,September 22-23 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20090923a.htm
+BoE,2009-10-08,12:00,Europe/London,07:00,2009-10-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-10-08,13:45,Europe/Berlin,07:45,2009-10-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-10-14,13:14,Asia/Tokyo,00:14,2009-10-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoJ,2009-10-30,13:05,Asia/Tokyo,00:05,2009-10-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+FOMC,2009-11-04,14:15,America/New_York,14:15,2009-11-04,Y,N,N,November 3-4 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20091104a.htm
+BoE,2009-11-05,12:00,Europe/London,07:00,2009-11-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2009-11-05,13:45,Europe/Berlin,07:45,2009-11-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoJ,2009-11-20,12:35,Asia/Tokyo,22:35,2009-11-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoJ,2009-12-01,15:38,Asia/Tokyo,01:38,2009-12-01,N,N,Y,Extraordinary meeting (fixed-rate funds-supplying operation); verify.,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+ECB,2009-12-03,13:45,Europe/Berlin,07:45,2009-12-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2009/html/index_include.en.html
+BoE,2009-12-10,12:00,Europe/London,07:00,2009-12-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2009-12-16,14:15,America/New_York,14:15,2009-12-16,Y,N,N,December 15-16 Meeting - 2009; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20091216a.htm
+BoJ,2009-12-18,12:13,Asia/Tokyo,22:13,2009-12-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmdeci/state_2009/index.htm
+BoE,2010-01-07,12:00,Europe/London,07:00,2010-01-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-01-14,13:45,Europe/Berlin,07:45,2010-01-14,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-01-26,12:26,Asia/Tokyo,22:26,2010-01-25,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2010-01-27,14:15,America/New_York,14:15,2010-01-27,Y,N,N,January 26-27 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100127a.htm
+BoE,2010-02-04,12:00,Europe/London,07:00,2010-02-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-02-04,13:45,Europe/Berlin,07:45,2010-02-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-02-18,11:45,Asia/Tokyo,21:45,2010-02-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-03-04,12:00,Europe/London,07:00,2010-03-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-03-04,13:45,Europe/Berlin,07:45,2010-03-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+FOMC,2010-03-16,14:15,America/New_York,14:15,2010-03-16,Y,N,N,March 16 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100316a.htm
+BoJ,2010-03-17,12:49,Asia/Tokyo,23:49,2010-03-16,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2010-04-07,12:03,Asia/Tokyo,23:03,2010-04-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-04-08,12:00,Europe/London,07:00,2010-04-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-04-08,13:45,Europe/Berlin,07:45,2010-04-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+FOMC,2010-04-28,14:15,America/New_York,14:15,2010-04-28,Y,N,N,April 27-28 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100428a.htm
+BoJ,2010-04-30,13:18,Asia/Tokyo,00:18,2010-04-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2010-05-06,13:45,Europe/Berlin,07:45,2010-05-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+FOMC,2010-05-09,21:15,America/New_York,21:15,2010-05-09,N,N,N,May 9 Conference Call - 2010,https://www.federalreserve.gov/newsevents/pressreleases/monetary20100509a.htm
+BoE,2010-05-10,12:00,Europe/London,07:00,2010-05-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2010-05-10,12:11,Asia/Tokyo,23:11,2010-05-09,N,N,Y,"Extraordinary meeting (US dollar funds-supplying operations, euro area crisis); verify.",https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2010-05-10,03:15,Europe/Berlin,21:15,2010-05-09,N,N,N,"Securities Markets Programme announced overnight 9-10 May 2010; time approximate; added manually, verify",https://www.ecb.europa.eu/press/pr/html/index.en.html
+BoJ,2010-05-21,12:42,Asia/Tokyo,23:42,2010-05-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-06-10,12:00,Europe/London,07:00,2010-06-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-06-10,13:45,Europe/Berlin,07:45,2010-06-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-06-15,12:56,Asia/Tokyo,23:56,2010-06-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2010-06-23,14:15,America/New_York,14:15,2010-06-23,Y,N,N,June 22-23 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100623a.htm
+BoE,2010-07-08,12:00,Europe/London,07:00,2010-07-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-07-08,13:45,Europe/Berlin,07:45,2010-07-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-07-15,12:45,Asia/Tokyo,23:45,2010-07-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-08-05,12:00,Europe/London,07:00,2010-08-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-08-05,13:45,Europe/Berlin,07:45,2010-08-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-08-10,12:28,Asia/Tokyo,23:28,2010-08-09,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2010-08-10,14:15,America/New_York,14:15,2010-08-10,Y,N,N,August 10 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100810a.htm
+BoJ,2010-08-30,12:11,Asia/Tokyo,23:11,2010-08-29,N,N,Y,Extraordinary meeting (expansion of fixed-rate operation); verify.,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2010-09-02,13:45,Europe/Berlin,07:45,2010-09-02,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-09-07,12:39,Asia/Tokyo,23:39,2010-09-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-09-09,12:00,Europe/London,07:00,2010-09-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2010-09-21,14:15,America/New_York,14:15,2010-09-21,Y,N,N,September 21 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20100921a.htm
+BoJ,2010-10-05,13:38,Asia/Tokyo,00:38,2010-10-05,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2010-10-07,12:00,Europe/London,07:00,2010-10-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-10-07,13:45,Europe/Berlin,07:45,2010-10-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-10-28,13:31,Asia/Tokyo,00:31,2010-10-28,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2010-11-03,14:15,America/New_York,14:15,2010-11-03,Y,N,N,November 2-3 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20101103a.htm
+BoE,2010-11-04,12:00,Europe/London,08:00,2010-11-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2010-11-04,13:45,Europe/Berlin,08:45,2010-11-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoJ,2010-11-05,11:36,Asia/Tokyo,22:36,2010-11-04,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2010-12-02,13:45,Europe/Berlin,07:45,2010-12-02,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2010/html/index_include.en.html
+BoE,2010-12-09,12:00,Europe/London,07:00,2010-12-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2010-12-14,14:15,America/New_York,14:15,2010-12-14,Y,N,N,December 14 Meeting - 2010; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20101214a.htm
+BoJ,2010-12-21,12:55,Asia/Tokyo,22:55,2010-12-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-01-13,12:00,Europe/London,07:00,2011-01-13,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-01-13,13:45,Europe/Berlin,07:45,2011-01-13,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoJ,2011-01-25,12:29,Asia/Tokyo,22:29,2011-01-24,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2011-01-26,14:15,America/New_York,14:15,2011-01-26,Y,N,N,January 25-26 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110126a.htm
+ECB,2011-02-03,13:45,Europe/Berlin,07:45,2011-02-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoE,2011-02-10,12:00,Europe/London,07:00,2011-02-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2011-02-15,12:37,Asia/Tokyo,22:37,2011-02-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2011-03-03,13:45,Europe/Berlin,07:45,2011-03-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoE,2011-03-10,12:00,Europe/London,07:00,2011-03-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2011-03-14,14:48,Asia/Tokyo,01:48,2011-03-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2011-03-15,14:15,America/New_York,14:15,2011-03-15,Y,N,N,March 15 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110315a.htm
+BoE,2011-04-07,12:00,Europe/London,07:00,2011-04-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2011-04-07,13:10,Asia/Tokyo,00:10,2011-04-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2011-04-07,13:45,Europe/Berlin,07:45,2011-04-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+FOMC,2011-04-27,12:30,America/New_York,12:30,2011-04-27,Y,N,Y,April 26-27 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110427a.htm
+BoJ,2011-04-28,13:31,Asia/Tokyo,00:31,2011-04-28,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-05-05,12:00,Europe/London,07:00,2011-05-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-05-05,13:45,Europe/Berlin,07:45,2011-05-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoJ,2011-05-20,12:14,Asia/Tokyo,23:14,2011-05-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-06-09,12:00,Europe/London,07:00,2011-06-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-06-09,13:45,Europe/Berlin,07:45,2011-06-09,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoJ,2011-06-14,12:42,Asia/Tokyo,23:42,2011-06-13,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2011-06-22,12:30,America/New_York,12:30,2011-06-22,Y,N,Y,June 21-22 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110622a.htm
+BoE,2011-07-07,12:00,Europe/London,07:00,2011-07-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-07-07,13:45,Europe/Berlin,07:45,2011-07-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoJ,2011-07-12,13:20,Asia/Tokyo,00:20,2011-07-12,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-08-04,12:00,Europe/London,07:00,2011-08-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2011-08-04,14:00,Asia/Tokyo,01:00,2011-08-04,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2011-08-04,13:45,Europe/Berlin,07:45,2011-08-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+FOMC,2011-08-09,14:15,America/New_York,14:15,2011-08-09,Y,N,N,August 9 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110809a.htm
+BoJ,2011-09-07,12:21,Asia/Tokyo,23:21,2011-09-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-09-08,12:00,Europe/London,07:00,2011-09-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-09-08,13:45,Europe/Berlin,07:45,2011-09-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+FOMC,2011-09-21,14:15,America/New_York,14:15,2011-09-21,Y,N,N,September 20-21 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20110921a.htm
+BoE,2011-10-06,12:00,Europe/London,07:00,2011-10-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-10-06,13:45,Europe/Berlin,07:45,2011-10-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoJ,2011-10-07,12:37,Asia/Tokyo,23:37,2011-10-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2011-10-27,13:31,Asia/Tokyo,00:31,2011-10-27,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2011-11-02,12:30,America/New_York,12:30,2011-11-02,Y,N,Y,November 1-2 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20111102a.htm
+ECB,2011-11-03,13:45,Europe/Berlin,08:45,2011-11-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+BoE,2011-11-10,12:00,Europe/London,07:00,2011-11-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2011-11-16,12:49,Asia/Tokyo,22:49,2011-11-15,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2011-11-30,22:00,Asia/Tokyo,08:00,2011-11-30,N,N,Y,Extraordinary meeting (coordinated central bank action on US dollar liquidity); verify.,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2011-12-08,12:00,Europe/London,07:00,2011-12-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2011-12-08,13:45,Europe/Berlin,07:45,2011-12-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2011/html/index_include.en.html
+FOMC,2011-12-13,14:15,America/New_York,14:15,2011-12-13,Y,N,N,December 13 Meeting - 2011; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20111213a.htm
+BoJ,2011-12-21,12:16,Asia/Tokyo,22:16,2011-12-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-01-12,12:00,Europe/London,07:00,2012-01-12,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-01-12,13:45,Europe/Berlin,07:45,2012-01-12,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-01-24,12:31,Asia/Tokyo,22:31,2012-01-23,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-01-25,12:30,America/New_York,12:30,2012-01-25,Y,N,Y,January 24-25 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120125a.htm
+BoE,2012-02-09,12:00,Europe/London,07:00,2012-02-09,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-02-09,13:45,Europe/Berlin,07:45,2012-02-09,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-02-14,12:43,Asia/Tokyo,22:43,2012-02-13,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-03-08,12:00,Europe/London,07:00,2012-03-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-03-08,13:45,Europe/Berlin,07:45,2012-03-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-03-13,14:07,Asia/Tokyo,01:07,2012-03-13,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-03-13,14:15,America/New_York,14:15,2012-03-13,Y,N,N,March 13 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120313a.htm
+ECB,2012-04-04,13:45,Europe/Berlin,07:45,2012-04-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoE,2012-04-05,12:00,Europe/London,07:00,2012-04-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2012-04-10,12:09,Asia/Tokyo,23:09,2012-04-09,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-04-25,12:30,America/New_York,12:30,2012-04-25,Y,N,Y,April 24-25 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120425a.htm
+BoJ,2012-04-27,12:46,Asia/Tokyo,23:46,2012-04-26,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2012-05-03,13:45,Europe/Berlin,07:45,2012-05-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoE,2012-05-10,12:00,Europe/London,07:00,2012-05-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2012-05-23,11:37,Asia/Tokyo,22:37,2012-05-22,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2012-06-06,13:45,Europe/Berlin,07:45,2012-06-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoE,2012-06-07,12:00,Europe/London,07:00,2012-06-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2012-06-15,11:52,Asia/Tokyo,22:52,2012-06-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-06-20,12:30,America/New_York,12:30,2012-06-20,Y,N,Y,June 19-20 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120620a.htm
+BoE,2012-07-05,12:00,Europe/London,07:00,2012-07-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-07-05,13:45,Europe/Berlin,07:45,2012-07-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-07-12,12:51,Asia/Tokyo,23:51,2012-07-11,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-08-01,14:15,America/New_York,14:15,2012-08-01,Y,N,N,July 31-August 1 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120801a.htm
+BoE,2012-08-02,12:00,Europe/London,07:00,2012-08-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-08-02,13:45,Europe/Berlin,07:45,2012-08-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-08-09,12:19,Asia/Tokyo,23:19,2012-08-08,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-09-06,12:00,Europe/London,07:00,2012-09-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-09-06,13:45,Europe/Berlin,07:45,2012-09-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+FOMC,2012-09-13,12:30,America/New_York,12:30,2012-09-13,Y,N,Y,September 12-13 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20120913a.htm
+BoJ,2012-09-19,12:44,Asia/Tokyo,23:44,2012-09-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-10-04,12:00,Europe/London,07:00,2012-10-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-10-04,13:45,Europe/Berlin,07:45,2012-10-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-10-05,12:14,Asia/Tokyo,23:14,2012-10-04,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2012-10-24,14:15,America/New_York,14:15,2012-10-24,Y,N,N,October 23-24 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20121024a.htm
+BoJ,2012-10-30,14:46,Asia/Tokyo,01:46,2012-10-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-11-08,12:00,Europe/London,07:00,2012-11-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-11-08,13:45,Europe/Berlin,07:45,2012-11-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+BoJ,2012-11-20,12:14,Asia/Tokyo,22:14,2012-11-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2012-12-06,12:00,Europe/London,07:00,2012-12-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2012-12-06,13:45,Europe/Berlin,07:45,2012-12-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2012/html/index_include.en.html
+FOMC,2012-12-12,12:30,America/New_York,12:30,2012-12-12,Y,N,Y,December 11-12 Meeting - 2012; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20121212a.htm
+BoJ,2012-12-20,13:01,Asia/Tokyo,23:01,2012-12-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-01-10,12:00,Europe/London,07:00,2013-01-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-01-10,13:45,Europe/Berlin,07:45,2013-01-10,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-01-22,12:47,Asia/Tokyo,22:47,2013-01-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2013-01-30,14:15,America/New_York,14:15,2013-01-30,Y,N,N,January 29-30 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130130a.htm
+BoE,2013-02-07,12:00,Europe/London,07:00,2013-02-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-02-07,13:45,Europe/Berlin,07:45,2013-02-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-02-14,12:39,Asia/Tokyo,22:39,2013-02-13,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-03-07,12:00,Europe/London,07:00,2013-03-07,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2013-03-07,12:24,Asia/Tokyo,22:24,2013-03-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2013-03-07,13:45,Europe/Berlin,07:45,2013-03-07,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+FOMC,2013-03-20,14:00,America/New_York,14:00,2013-03-20,Y,N,Y,March 19-20 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130320a.htm
+BoE,2013-04-04,12:00,Europe/London,07:00,2013-04-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2013-04-04,13:40,Asia/Tokyo,00:40,2013-04-04,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2013-04-04,13:45,Europe/Berlin,07:45,2013-04-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-04-26,13:35,Asia/Tokyo,00:35,2013-04-26,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2013-05-01,14:00,America/New_York,14:00,2013-05-01,Y,N,N,April/May 30-1 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130501a.htm
+ECB,2013-05-02,13:45,Europe/Berlin,07:45,2013-05-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoE,2013-05-09,12:00,Europe/London,07:00,2013-05-09,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2013-05-22,12:07,Asia/Tokyo,23:07,2013-05-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-06-06,12:00,Europe/London,07:00,2013-06-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-06-06,13:45,Europe/Berlin,07:45,2013-06-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-06-11,11:48,Asia/Tokyo,22:48,2013-06-10,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2013-06-19,14:00,America/New_York,14:00,2013-06-19,Y,N,Y,June 18-19 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130619a.htm
+BoE,2013-07-04,12:00,Europe/London,07:00,2013-07-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-07-04,13:45,Europe/Berlin,07:45,2013-07-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-07-11,11:47,Asia/Tokyo,22:47,2013-07-10,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2013-07-31,14:00,America/New_York,14:00,2013-07-31,Y,N,N,July 30-31 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130731a.htm
+BoE,2013-08-01,12:00,Europe/London,07:00,2013-08-01,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-08-01,13:45,Europe/Berlin,07:45,2013-08-01,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-08-08,11:59,Asia/Tokyo,22:59,2013-08-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-09-05,12:00,Europe/London,07:00,2013-09-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2013-09-05,11:42,Asia/Tokyo,22:42,2013-09-04,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2013-09-05,13:45,Europe/Berlin,07:45,2013-09-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+FOMC,2013-09-18,14:00,America/New_York,14:00,2013-09-18,Y,N,Y,September 17-18 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20130918a.htm
+ECB,2013-10-02,13:45,Europe/Berlin,07:45,2013-10-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-10-04,11:49,Asia/Tokyo,22:49,2013-10-03,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-10-10,12:00,Europe/London,07:00,2013-10-10,Y,N,N,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2013-10-30,14:00,America/New_York,14:00,2013-10-30,Y,N,N,October 29-30 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20131030a.htm
+BoJ,2013-10-31,13:14,Asia/Tokyo,00:14,2013-10-31,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-11-07,12:00,Europe/London,07:00,2013-11-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-11-07,13:45,Europe/Berlin,07:45,2013-11-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+BoJ,2013-11-21,12:15,Asia/Tokyo,22:15,2013-11-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2013-12-05,12:00,Europe/London,07:00,2013-12-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2013-12-05,13:45,Europe/Berlin,07:45,2013-12-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2013/html/index_include.en.html
+FOMC,2013-12-18,14:00,America/New_York,14:00,2013-12-18,Y,N,Y,December 17-18 Meeting - 2013; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20131218a.htm
+BoJ,2013-12-20,11:57,Asia/Tokyo,21:57,2013-12-19,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-01-09,12:00,Europe/London,07:00,2014-01-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-01-09,13:45,Europe/Berlin,07:45,2014-01-09,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-01-22,12:20,Asia/Tokyo,22:20,2014-01-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2014-01-29,14:00,America/New_York,14:00,2014-01-29,Y,N,N,January 28-29 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140129a.htm
+BoE,2014-02-06,12:00,Europe/London,07:00,2014-02-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-02-06,13:45,Europe/Berlin,07:45,2014-02-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-02-18,12:28,Asia/Tokyo,22:28,2014-02-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-03-06,12:00,Europe/London,07:00,2014-03-06,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-03-06,13:45,Europe/Berlin,07:45,2014-03-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-03-11,12:00,Asia/Tokyo,23:00,2014-03-10,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2014-03-19,14:00,America/New_York,14:00,2014-03-19,Y,N,Y,March 18-19 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140319a.htm
+ECB,2014-04-03,13:45,Europe/Berlin,07:45,2014-04-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-04-08,11:50,Asia/Tokyo,22:50,2014-04-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-04-10,12:00,Europe/London,07:00,2014-04-10,Y,N,N,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2014-04-30,12:51,Asia/Tokyo,23:51,2014-04-29,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2014-04-30,14:00,America/New_York,14:00,2014-04-30,Y,N,N,April 29-30 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140430a.htm
+BoE,2014-05-08,12:00,Europe/London,07:00,2014-05-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-05-08,13:45,Europe/Berlin,07:45,2014-05-08,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-05-21,11:41,Asia/Tokyo,22:41,2014-05-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-06-05,12:00,Europe/London,07:00,2014-06-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-06-05,13:45,Europe/Berlin,07:45,2014-06-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-06-13,11:41,Asia/Tokyo,22:41,2014-06-12,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2014-06-18,14:00,America/New_York,14:00,2014-06-18,Y,N,Y,June 17-18 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140618a.htm
+ECB,2014-07-03,13:45,Europe/Berlin,07:45,2014-07-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoE,2014-07-10,12:00,Europe/London,07:00,2014-07-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2014-07-15,11:58,Asia/Tokyo,22:58,2014-07-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2014-07-30,14:00,America/New_York,14:00,2014-07-30,Y,N,N,July 29-30 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140730a.htm
+BoE,2014-08-07,12:00,Europe/London,07:00,2014-08-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-08-07,13:45,Europe/Berlin,07:45,2014-08-07,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-08-08,12:08,Asia/Tokyo,23:08,2014-08-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-09-04,12:00,Europe/London,07:00,2014-09-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2014-09-04,12:07,Asia/Tokyo,23:07,2014-09-03,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2014-09-04,13:45,Europe/Berlin,07:45,2014-09-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+FOMC,2014-09-17,14:00,America/New_York,14:00,2014-09-17,Y,N,Y,September 16-17 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20140917a.htm
+ECB,2014-10-02,13:45,Europe/Berlin,07:45,2014-10-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-10-07,13:54,Asia/Tokyo,00:54,2014-10-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-10-09,12:00,Europe/London,07:00,2014-10-09,Y,N,N,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2014-10-29,14:00,America/New_York,14:00,2014-10-29,Y,N,N,October 28-29 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20141029a.htm
+BoJ,2014-10-31,13:44,Asia/Tokyo,00:44,2014-10-31,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-11-06,12:00,Europe/London,07:00,2014-11-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-11-06,13:45,Europe/Berlin,07:45,2014-11-06,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+BoJ,2014-11-19,12:24,Asia/Tokyo,22:24,2014-11-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2014-12-04,12:00,Europe/London,07:00,2014-12-04,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2014-12-04,13:45,Europe/Berlin,07:45,2014-12-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2014/html/index_include.en.html
+FOMC,2014-12-17,14:00,America/New_York,14:00,2014-12-17,Y,N,Y,December 16-17 Meeting - 2014; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20141217a.htm
+BoJ,2014-12-19,12:28,Asia/Tokyo,22:28,2014-12-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-01-08,12:00,Europe/London,07:00,2015-01-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-01-21,12:29,Asia/Tokyo,22:29,2015-01-20,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2015-01-22,13:45,Europe/Berlin,07:45,2015-01-22,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+FOMC,2015-01-28,14:00,America/New_York,14:00,2015-01-28,Y,N,N,January 27-28 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150128a.htm
+BoE,2015-02-05,12:00,Europe/London,07:00,2015-02-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-02-18,11:49,Asia/Tokyo,21:49,2015-02-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-03-05,12:00,Europe/London,07:00,2015-03-05,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2015-03-05,13:45,Europe/Berlin,07:45,2015-03-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+BoJ,2015-03-17,12:04,Asia/Tokyo,23:04,2015-03-16,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2015-03-18,14:00,America/New_York,14:00,2015-03-18,Y,N,Y,March 17-18 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150318a.htm
+BoJ,2015-04-08,12:36,Asia/Tokyo,23:36,2015-04-07,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-04-09,12:00,Europe/London,07:00,2015-04-09,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2015-04-15,13:45,Europe/Berlin,07:45,2015-04-15,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+FOMC,2015-04-29,14:00,America/New_York,14:00,2015-04-29,Y,N,N,April 28-29 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150429a.htm
+BoJ,2015-04-30,13:04,Asia/Tokyo,00:04,2015-04-30,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-05-11,12:00,Europe/London,07:00,2015-05-11,Y,Y,Y,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-05-22,11:49,Asia/Tokyo,22:49,2015-05-21,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2015-06-03,13:45,Europe/Berlin,07:45,2015-06-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+BoE,2015-06-04,12:00,Europe/London,07:00,2015-06-04,Y,N,N,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2015-06-17,14:00,America/New_York,14:00,2015-06-17,Y,N,Y,June 16-17 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150617a.htm
+BoJ,2015-06-19,12:04,Asia/Tokyo,23:04,2015-06-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-07-09,12:00,Europe/London,07:00,2015-07-09,Y,N,N,spreadsheet date was the first meeting day; corrected to announcement day,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-07-15,12:18,Asia/Tokyo,23:18,2015-07-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2015-07-16,13:45,Europe/Berlin,07:45,2015-07-16,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+FOMC,2015-07-29,14:00,America/New_York,14:00,2015-07-29,Y,N,N,July 28-29 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150729a.htm
+BoE,2015-08-06,12:00,Europe/London,07:00,2015-08-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-08-07,12:18,Asia/Tokyo,23:18,2015-08-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2015-09-03,13:45,Europe/Berlin,07:45,2015-09-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+BoE,2015-09-10,12:00,Europe/London,07:00,2015-09-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-09-15,12:07,Asia/Tokyo,23:07,2015-09-14,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2015-09-17,14:00,America/New_York,14:00,2015-09-17,Y,N,Y,September 16-17 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20150917a.htm
+BoJ,2015-10-07,12:00,Asia/Tokyo,23:00,2015-10-06,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-10-08,12:00,Europe/London,07:00,2015-10-08,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2015-10-22,13:45,Europe/Berlin,07:45,2015-10-22,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+FOMC,2015-10-28,14:00,America/New_York,14:00,2015-10-28,Y,N,N,October 27-28 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20151028a.htm
+BoJ,2015-10-30,12:22,Asia/Tokyo,23:22,2015-10-29,Y,Y,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2015-11-05,12:00,Europe/London,07:00,2015-11-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2015-11-19,12:17,Asia/Tokyo,22:17,2015-11-18,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2015-12-03,13:45,Europe/Berlin,07:45,2015-12-03,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2015/html/index_include.en.html
+BoE,2015-12-10,12:00,Europe/London,07:00,2015-12-10,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2015-12-16,14:00,America/New_York,14:00,2015-12-16,Y,N,Y,December 15-16 Meeting - 2015; time from roadmap rule (not stated on the statement page),https://www.federalreserve.gov/newsevents/pressreleases/monetary20151216a.htm
+BoJ,2015-12-18,12:50,Asia/Tokyo,22:50,2015-12-17,Y,N,Y,,https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2016-01-14,12:00,Europe/London,07:00,2016-01-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-01-21,13:45,Europe/Berlin,07:45,2016-01-21,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+FOMC,2016-01-27,14:00,America/New_York,14:00,2016-01-27,Y,N,N,January 26-27 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm
+BoJ,2016-01-29,12:00,Asia/Tokyo,22:00,2016-01-28,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2016-02-04,12:00,Europe/London,07:00,2016-02-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-03-10,13:45,Europe/Berlin,07:45,2016-03-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+BoJ,2016-03-15,12:00,Asia/Tokyo,23:00,2016-03-14,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2016-03-16,14:00,America/New_York,14:00,2016-03-16,Y,N,Y,March 15-16 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm
+BoE,2016-03-17,12:00,Europe/London,08:00,2016-03-17,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoE,2016-04-14,12:00,Europe/London,07:00,2016-04-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-04-21,13:45,Europe/Berlin,07:45,2016-04-21,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+FOMC,2016-04-27,14:00,America/New_York,14:00,2016-04-27,Y,N,N,April 26-27 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm
+BoJ,2016-04-28,12:00,Asia/Tokyo,23:00,2016-04-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2016-05-12,12:00,Europe/London,07:00,2016-05-12,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-06-02,13:45,Europe/Berlin,07:45,2016-06-02,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+FOMC,2016-06-15,14:00,America/New_York,14:00,2016-06-15,Y,N,Y,June 14-15 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm
+BoE,2016-06-16,12:00,Europe/London,07:00,2016-06-16,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2016-06-16,12:00,Asia/Tokyo,23:00,2016-06-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2016-07-14,12:00,Europe/London,07:00,2016-07-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-07-21,13:45,Europe/Berlin,07:45,2016-07-21,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+FOMC,2016-07-27,14:00,America/New_York,14:00,2016-07-27,Y,N,N,July 26-27 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm
+BoJ,2016-07-29,12:00,Asia/Tokyo,23:00,2016-07-28,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2016-08-04,12:00,Europe/London,07:00,2016-08-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-09-08,13:45,Europe/Berlin,07:45,2016-09-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+BoE,2016-09-15,12:00,Europe/London,07:00,2016-09-15,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2016-09-21,12:00,Asia/Tokyo,23:00,2016-09-20,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2016-09-21,14:00,America/New_York,14:00,2016-09-21,Y,N,Y,September 20-21 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm
+ECB,2016-10-20,13:45,Europe/Berlin,07:45,2016-10-20,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+BoJ,2016-11-01,12:00,Asia/Tokyo,23:00,2016-10-31,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2016-11-02,14:00,America/New_York,14:00,2016-11-02,Y,N,N,November 1-2 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm
+BoE,2016-11-03,12:00,Europe/London,08:00,2016-11-03,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2016-12-08,13:45,Europe/Berlin,07:45,2016-12-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2016/html/index_include.en.html
+FOMC,2016-12-14,14:00,America/New_York,14:00,2016-12-14,Y,N,Y,December 13-14 Meeting - 2016,https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm
+BoE,2016-12-15,12:00,Europe/London,07:00,2016-12-15,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2016-12-20,12:00,Asia/Tokyo,22:00,2016-12-19,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2017-01-19,13:45,Europe/Berlin,07:45,2017-01-19,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+BoJ,2017-01-31,12:00,Asia/Tokyo,22:00,2017-01-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2017-02-01,14:00,America/New_York,14:00,2017-02-01,Y,N,N,Jan/Feb 31-1 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm
+BoE,2017-02-02,12:00,Europe/London,07:00,2017-02-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2017-03-09,13:45,Europe/Berlin,07:45,2017-03-09,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+FOMC,2017-03-15,14:00,America/New_York,14:00,2017-03-15,Y,N,Y,March 14-15 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm
+BoE,2017-03-16,12:00,Europe/London,08:00,2017-03-16,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2017-03-16,12:00,Asia/Tokyo,23:00,2017-03-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2017-04-27,12:00,Asia/Tokyo,23:00,2017-04-26,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2017-04-27,13:45,Europe/Berlin,07:45,2017-04-27,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+FOMC,2017-05-03,14:00,America/New_York,14:00,2017-05-03,Y,N,N,May 2-3 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm
+BoE,2017-05-11,12:00,Europe/London,07:00,2017-05-11,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2017-06-08,13:45,Europe/Berlin,07:45,2017-06-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+FOMC,2017-06-14,14:00,America/New_York,14:00,2017-06-14,Y,N,Y,June 13-14 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm
+BoE,2017-06-15,12:00,Europe/London,07:00,2017-06-15,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2017-06-16,12:00,Asia/Tokyo,23:00,2017-06-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2017-07-20,12:00,Asia/Tokyo,23:00,2017-07-19,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2017-07-20,13:45,Europe/Berlin,07:45,2017-07-20,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+FOMC,2017-07-26,14:00,America/New_York,14:00,2017-07-26,Y,N,N,July 25-26 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm
+BoE,2017-08-03,12:00,Europe/London,07:00,2017-08-03,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2017-09-07,13:45,Europe/Berlin,07:45,2017-09-07,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+BoE,2017-09-14,12:00,Europe/London,07:00,2017-09-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2017-09-20,14:00,America/New_York,14:00,2017-09-20,Y,N,Y,September 19-20 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm
+BoJ,2017-09-21,12:00,Asia/Tokyo,23:00,2017-09-20,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2017-10-26,13:45,Europe/Berlin,07:45,2017-10-26,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+BoJ,2017-10-31,12:00,Asia/Tokyo,23:00,2017-10-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2017-11-01,14:00,America/New_York,14:00,2017-11-01,Y,N,N,Oct/Nov 31-1 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm
+BoE,2017-11-02,12:00,Europe/London,08:00,2017-11-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2017-12-13,14:00,America/New_York,14:00,2017-12-13,Y,N,Y,December 12-13 Meeting - 2017,https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm
+BoE,2017-12-14,12:00,Europe/London,07:00,2017-12-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2017-12-14,13:45,Europe/Berlin,07:45,2017-12-14,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2017/html/index_include.en.html
+BoJ,2017-12-21,12:00,Asia/Tokyo,22:00,2017-12-20,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2018-01-23,12:00,Asia/Tokyo,22:00,2018-01-22,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2018-01-25,13:45,Europe/Berlin,07:45,2018-01-25,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+FOMC,2018-01-31,14:00,America/New_York,14:00,2018-01-31,Y,N,N,January 30-31 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm
+BoE,2018-02-08,12:00,Europe/London,07:00,2018-02-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2018-03-08,13:45,Europe/Berlin,07:45,2018-03-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-03-09,12:00,Asia/Tokyo,22:00,2018-03-08,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2018-03-21,14:00,America/New_York,14:00,2018-03-21,Y,N,Y,March 20-21 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm
+BoE,2018-03-22,12:00,Europe/London,08:00,2018-03-22,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2018-04-26,13:45,Europe/Berlin,07:45,2018-04-26,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-04-27,12:00,Asia/Tokyo,23:00,2018-04-26,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2018-05-02,14:00,America/New_York,14:00,2018-05-02,Y,N,N,May 1-2 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm
+BoE,2018-05-10,12:00,Europe/London,07:00,2018-05-10,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2018-06-13,14:00,America/New_York,14:00,2018-06-13,Y,N,Y,June 12-13 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm
+ECB,2018-06-14,13:45,Europe/Berlin,07:45,2018-06-14,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-06-15,12:00,Asia/Tokyo,23:00,2018-06-14,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2018-06-21,12:00,Europe/London,07:00,2018-06-21,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2018-07-26,13:45,Europe/Berlin,07:45,2018-07-26,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-07-31,12:00,Asia/Tokyo,23:00,2018-07-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2018-08-01,14:00,America/New_York,14:00,2018-08-01,Y,N,N,Jul/Aug 31-1 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm
+BoE,2018-08-02,12:00,Europe/London,07:00,2018-08-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoE,2018-09-13,12:00,Europe/London,07:00,2018-09-13,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2018-09-13,13:45,Europe/Berlin,07:45,2018-09-13,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-09-19,12:00,Asia/Tokyo,23:00,2018-09-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2018-09-26,14:00,America/New_York,14:00,2018-09-26,Y,N,Y,September 25-26 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm
+ECB,2018-10-25,13:45,Europe/Berlin,07:45,2018-10-25,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+BoJ,2018-10-31,12:00,Asia/Tokyo,23:00,2018-10-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2018-11-01,12:00,Europe/London,08:00,2018-11-01,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2018-11-08,14:00,America/New_York,14:00,2018-11-08,Y,N,N,November 7-8 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm
+ECB,2018-12-13,13:45,Europe/Berlin,07:45,2018-12-13,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2018/html/index_include.en.html
+FOMC,2018-12-19,14:00,America/New_York,14:00,2018-12-19,Y,N,Y,December 18-19 Meeting - 2018,https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm
+BoE,2018-12-20,12:00,Europe/London,07:00,2018-12-20,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2018-12-20,12:00,Asia/Tokyo,22:00,2018-12-19,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2019-01-23,12:00,Asia/Tokyo,22:00,2019-01-22,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2019-01-24,13:45,Europe/Berlin,07:45,2019-01-24,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+FOMC,2019-01-30,14:00,America/New_York,14:00,2019-01-30,Y,N,Y,January 29-30 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm
+BoE,2019-02-07,12:00,Europe/London,07:00,2019-02-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2019-03-07,13:45,Europe/Berlin,07:45,2019-03-07,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+BoJ,2019-03-15,12:00,Asia/Tokyo,23:00,2019-03-14,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2019-03-20,14:00,America/New_York,14:00,2019-03-20,Y,N,Y,March 19-20 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm
+BoE,2019-03-21,12:00,Europe/London,08:00,2019-03-21,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2019-04-10,13:45,Europe/Berlin,07:45,2019-04-10,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+BoJ,2019-04-25,12:00,Asia/Tokyo,23:00,2019-04-24,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2019-05-01,14:00,America/New_York,14:00,2019-05-01,Y,N,Y,April/May 30-1 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm
+BoE,2019-05-02,12:00,Europe/London,07:00,2019-05-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2019-06-06,13:45,Europe/Berlin,07:45,2019-06-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+FOMC,2019-06-19,14:00,America/New_York,14:00,2019-06-19,Y,N,Y,June 18-19 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm
+BoE,2019-06-20,12:00,Europe/London,07:00,2019-06-20,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2019-06-20,12:00,Asia/Tokyo,23:00,2019-06-19,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2019-07-25,13:45,Europe/Berlin,07:45,2019-07-25,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+BoJ,2019-07-30,12:00,Asia/Tokyo,23:00,2019-07-29,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2019-07-31,14:00,America/New_York,14:00,2019-07-31,Y,N,Y,July 30-31 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm
+BoE,2019-08-01,12:00,Europe/London,07:00,2019-08-01,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2019-09-12,13:45,Europe/Berlin,07:45,2019-09-12,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+FOMC,2019-09-18,14:00,America/New_York,14:00,2019-09-18,Y,N,Y,September 17-18 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm
+BoE,2019-09-19,12:00,Europe/London,07:00,2019-09-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2019-09-19,12:00,Asia/Tokyo,23:00,2019-09-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2019-10-24,13:45,Europe/Berlin,07:45,2019-10-24,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+FOMC,2019-10-30,14:00,America/New_York,14:00,2019-10-30,Y,N,Y,October 29-30 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm
+BoJ,2019-10-31,12:00,Asia/Tokyo,23:00,2019-10-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2019-11-07,12:00,Europe/London,07:00,2019-11-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2019-12-11,14:00,America/New_York,14:00,2019-12-11,Y,N,Y,December 10-11 Meeting - 2019,https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm
+ECB,2019-12-12,13:45,Europe/Berlin,07:45,2019-12-12,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2019/html/index_include.en.html
+BoE,2019-12-19,12:00,Europe/London,07:00,2019-12-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2019-12-19,12:00,Asia/Tokyo,22:00,2019-12-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2020-01-21,12:00,Asia/Tokyo,22:00,2020-01-20,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2020-01-23,13:45,Europe/Berlin,07:45,2020-01-23,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-01-29,14:00,America/New_York,14:00,2020-01-29,Y,N,Y,January 28-29 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm
+BoE,2020-01-30,12:00,Europe/London,07:00,2020-01-30,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2020-03-03,10:00,America/New_York,10:00,2020-03-03,N,N,Y,March 2 (unscheduled) Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm
+BoE,2020-03-11,07:00,Europe/London,03:00,2020-03-11,N,N,N,"Emergency Bank Rate cut (Covid-19); in the voting spreadsheet, relabelled unscheduled",https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2020-03-12,13:45,Europe/Berlin,08:45,2020-03-12,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-03-15,17:00,America/New_York,17:00,2020-03-15,N,N,Y,March 15 (unscheduled) Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm
+BoJ,2020-03-16,12:00,Asia/Tokyo,23:00,2020-03-15,N,N,Y,Meeting brought forward from 18-19 March (Covid-19); verify. time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2020-03-18,23:30,Europe/Berlin,18:30,2020-03-18,N,N,N,"Pandemic emergency purchase programme announced late evening; time approximate; added manually, verify",https://www.ecb.europa.eu/press/pr/html/index.en.html
+BoE,2020-03-19,12:00,Europe/London,08:00,2020-03-19,N,N,N,"Special MPC meeting: Bank Rate cut and asset purchases (Covid-19); time to verify; in the voting spreadsheet, relabelled unscheduled",https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2020-03-19,09:00,America/New_York,09:00,2020-03-19,N,N,N,March 19 (notation vote) - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200319b.htm
+FOMC,2020-03-23,08:00,America/New_York,08:00,2020-03-23,N,N,N,March 23 (notation vote) - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm
+BoE,2020-03-26,12:00,Europe/London,08:00,2020-03-26,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2020-03-31,08:30,America/New_York,08:30,2020-03-31,N,N,N,March 31 (notation vote) - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm
+BoJ,2020-04-27,12:00,Asia/Tokyo,23:00,2020-04-26,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2020-04-29,14:00,America/New_York,14:00,2020-04-29,Y,N,Y,April 28-29 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm
+ECB,2020-04-30,13:45,Europe/Berlin,07:45,2020-04-30,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+BoE,2020-05-07,12:00,Europe/London,07:00,2020-05-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2020-05-22,12:00,Asia/Tokyo,23:00,2020-05-21,N,N,Y,"Extraordinary meeting (new funds-supplying operation, Covid-19); verify. time approximate (midday JST)",https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2020-06-04,13:45,Europe/Berlin,07:45,2020-06-04,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-06-10,14:00,America/New_York,14:00,2020-06-10,Y,N,Y,June 9-10 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm
+BoJ,2020-06-16,12:00,Asia/Tokyo,23:00,2020-06-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2020-06-18,12:00,Europe/London,07:00,2020-06-18,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2020-07-15,12:00,Asia/Tokyo,23:00,2020-07-14,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2020-07-16,13:45,Europe/Berlin,07:45,2020-07-16,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-07-29,14:00,America/New_York,14:00,2020-07-29,Y,N,Y,July 28-29 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm
+BoE,2020-08-06,12:00,Europe/London,07:00,2020-08-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2020-08-27,09:10,America/New_York,09:10,2020-08-27,N,N,N,August 27 (notation vote) - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200827a.htm
+ECB,2020-09-10,13:45,Europe/Berlin,07:45,2020-09-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-09-16,14:00,America/New_York,14:00,2020-09-16,Y,N,Y,September 15-16 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm
+BoE,2020-09-17,12:00,Europe/London,07:00,2020-09-17,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2020-09-17,12:00,Asia/Tokyo,23:00,2020-09-16,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2020-10-29,12:00,Asia/Tokyo,23:00,2020-10-28,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2020-10-29,13:45,Europe/Berlin,08:45,2020-10-29,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+BoE,2020-11-05,12:00,Europe/London,07:00,2020-11-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2020-11-05,14:00,America/New_York,14:00,2020-11-05,Y,N,Y,November 4-5 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm
+ECB,2020-12-10,13:45,Europe/Berlin,07:45,2020-12-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2020/html/index_include.en.html
+FOMC,2020-12-16,14:00,America/New_York,14:00,2020-12-16,Y,N,Y,December 15-16 Meeting - 2020,https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm
+BoE,2020-12-17,12:00,Europe/London,07:00,2020-12-17,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2020-12-18,12:00,Asia/Tokyo,22:00,2020-12-17,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2021-01-21,12:00,Asia/Tokyo,22:00,2021-01-20,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2021-01-21,13:45,Europe/Berlin,07:45,2021-01-21,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+FOMC,2021-01-27,14:00,America/New_York,14:00,2021-01-27,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm
+BoE,2021-02-04,12:00,Europe/London,07:00,2021-02-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2021-03-11,13:45,Europe/Berlin,07:45,2021-03-11,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+FOMC,2021-03-17,14:00,America/New_York,14:00,2021-03-17,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm
+BoE,2021-03-18,12:00,Europe/London,08:00,2021-03-18,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2021-03-19,12:00,Asia/Tokyo,23:00,2021-03-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2021-04-22,13:45,Europe/Berlin,07:45,2021-04-22,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+BoJ,2021-04-27,12:00,Asia/Tokyo,23:00,2021-04-26,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2021-04-28,14:00,America/New_York,14:00,2021-04-28,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm
+BoE,2021-05-06,12:00,Europe/London,07:00,2021-05-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2021-06-10,13:45,Europe/Berlin,07:45,2021-06-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+FOMC,2021-06-16,14:00,America/New_York,14:00,2021-06-16,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm
+BoJ,2021-06-18,12:00,Asia/Tokyo,23:00,2021-06-17,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2021-06-24,12:00,Europe/London,07:00,2021-06-24,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2021-07-16,12:00,Asia/Tokyo,23:00,2021-07-15,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2021-07-22,13:45,Europe/Berlin,07:45,2021-07-22,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+FOMC,2021-07-28,14:00,America/New_York,14:00,2021-07-28,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm
+BoE,2021-08-05,12:00,Europe/London,07:00,2021-08-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2021-09-09,13:45,Europe/Berlin,07:45,2021-09-09,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+BoJ,2021-09-22,12:00,Asia/Tokyo,23:00,2021-09-21,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2021-09-22,14:00,America/New_York,14:00,2021-09-22,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm
+BoE,2021-09-23,12:00,Europe/London,07:00,2021-09-23,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2021-10-28,12:00,Asia/Tokyo,23:00,2021-10-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2021-10-28,13:45,Europe/Berlin,07:45,2021-10-28,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+FOMC,2021-11-03,14:00,America/New_York,14:00,2021-11-03,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm
+BoE,2021-11-04,12:00,Europe/London,08:00,2021-11-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2021-12-15,14:00,America/New_York,14:00,2021-12-15,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm
+BoE,2021-12-16,12:00,Europe/London,07:00,2021-12-16,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2021-12-16,13:45,Europe/Berlin,07:45,2021-12-16,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2021/html/index_include.en.html
+BoJ,2021-12-17,12:00,Asia/Tokyo,22:00,2021-12-16,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2022-01-18,12:00,Asia/Tokyo,22:00,2022-01-17,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2022-01-26,14:00,America/New_York,14:00,2022-01-26,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm
+BoE,2022-02-03,12:00,Europe/London,07:00,2022-02-03,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2022-02-03,13:45,Europe/Berlin,07:45,2022-02-03,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+ECB,2022-03-10,13:45,Europe/Berlin,07:45,2022-03-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+FOMC,2022-03-16,14:00,America/New_York,14:00,2022-03-16,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm
+BoE,2022-03-17,12:00,Europe/London,08:00,2022-03-17,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2022-03-18,12:00,Asia/Tokyo,23:00,2022-03-17,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2022-04-14,13:45,Europe/Berlin,07:45,2022-04-14,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+BoJ,2022-04-28,12:00,Asia/Tokyo,23:00,2022-04-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2022-05-04,14:00,America/New_York,14:00,2022-05-04,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm
+BoE,2022-05-05,12:00,Europe/London,07:00,2022-05-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2022-06-09,13:45,Europe/Berlin,07:45,2022-06-09,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+ECB,2022-06-15,17:00,Europe/Berlin,11:00,2022-06-15,N,N,N,"Ad hoc Governing Council meeting on market fragmentation; time approximate; added manually, verify",https://www.ecb.europa.eu/press/pr/html/index.en.html
+FOMC,2022-06-15,14:00,America/New_York,14:00,2022-06-15,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm
+BoE,2022-06-16,12:00,Europe/London,07:00,2022-06-16,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2022-06-17,12:00,Asia/Tokyo,23:00,2022-06-16,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2022-07-21,12:00,Asia/Tokyo,23:00,2022-07-20,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2022-07-21,14:15,Europe/Berlin,08:15,2022-07-21,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+FOMC,2022-07-27,14:00,America/New_York,14:00,2022-07-27,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm
+BoE,2022-08-04,12:00,Europe/London,07:00,2022-08-04,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2022-09-08,14:15,Europe/Berlin,08:15,2022-09-08,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+FOMC,2022-09-21,14:00,America/New_York,14:00,2022-09-21,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm
+BoE,2022-09-22,12:00,Europe/London,07:00,2022-09-22,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2022-09-22,12:00,Asia/Tokyo,23:00,2022-09-21,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2022-09-28,11:00,Europe/London,06:00,2022-09-28,N,N,N,"Gilt market intervention (Bank of England, financial stability); not an MPC decision; time approximate; added manually, verify",https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2022-10-27,14:15,Europe/Berlin,08:15,2022-10-27,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+BoJ,2022-10-28,12:00,Asia/Tokyo,23:00,2022-10-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2022-11-02,14:00,America/New_York,14:00,2022-11-02,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm
+BoE,2022-11-03,12:00,Europe/London,08:00,2022-11-03,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2022-12-14,14:00,America/New_York,14:00,2022-12-14,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm
+BoE,2022-12-15,12:00,Europe/London,07:00,2022-12-15,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2022-12-15,14:15,Europe/Berlin,08:15,2022-12-15,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2022/html/index_include.en.html
+BoJ,2022-12-20,12:00,Asia/Tokyo,22:00,2022-12-19,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2023-01-18,12:00,Asia/Tokyo,22:00,2023-01-17,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2023-02-01,14:00,America/New_York,14:00,2023-02-01,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm
+BoE,2023-02-02,12:00,Europe/London,07:00,2023-02-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2023-02-02,14:15,Europe/Berlin,08:15,2023-02-02,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoJ,2023-03-10,12:00,Asia/Tokyo,22:00,2023-03-09,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2023-03-16,14:15,Europe/Berlin,09:15,2023-03-16,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+FOMC,2023-03-22,14:00,America/New_York,14:00,2023-03-22,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm
+BoE,2023-03-23,12:00,Europe/London,08:00,2023-03-23,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2023-04-28,12:00,Asia/Tokyo,23:00,2023-04-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2023-05-03,14:00,America/New_York,14:00,2023-05-03,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm
+ECB,2023-05-04,14:15,Europe/Berlin,08:15,2023-05-04,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoE,2023-05-11,12:00,Europe/London,07:00,2023-05-11,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2023-06-14,14:00,America/New_York,14:00,2023-06-14,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm
+ECB,2023-06-15,14:15,Europe/Berlin,08:15,2023-06-15,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoJ,2023-06-16,12:00,Asia/Tokyo,23:00,2023-06-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2023-06-22,12:00,Europe/London,07:00,2023-06-22,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2023-07-26,14:00,America/New_York,14:00,2023-07-26,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm
+ECB,2023-07-27,14:15,Europe/Berlin,08:15,2023-07-27,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoJ,2023-07-28,12:00,Asia/Tokyo,23:00,2023-07-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2023-08-03,12:00,Europe/London,07:00,2023-08-03,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2023-09-14,14:15,Europe/Berlin,08:15,2023-09-14,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+FOMC,2023-09-20,14:00,America/New_York,14:00,2023-09-20,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm
+BoE,2023-09-21,12:00,Europe/London,07:00,2023-09-21,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2023-09-22,12:00,Asia/Tokyo,23:00,2023-09-21,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2023-10-26,14:15,Europe/Berlin,08:15,2023-10-26,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoJ,2023-10-31,12:00,Asia/Tokyo,23:00,2023-10-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2023-11-01,14:00,America/New_York,14:00,2023-11-01,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm
+BoE,2023-11-02,12:00,Europe/London,08:00,2023-11-02,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2023-12-13,14:00,America/New_York,14:00,2023-12-13,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm
+BoE,2023-12-14,12:00,Europe/London,07:00,2023-12-14,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2023-12-14,14:15,Europe/Berlin,08:15,2023-12-14,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2023/html/index_include.en.html
+BoJ,2023-12-19,12:00,Asia/Tokyo,22:00,2023-12-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2024-01-23,12:00,Asia/Tokyo,22:00,2024-01-22,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2024-01-25,14:15,Europe/Berlin,08:15,2024-01-25,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+FOMC,2024-01-31,14:00,America/New_York,14:00,2024-01-31,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm
+BoE,2024-02-01,12:00,Europe/London,07:00,2024-02-01,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2024-03-07,14:15,Europe/Berlin,08:15,2024-03-07,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+BoJ,2024-03-19,12:00,Asia/Tokyo,23:00,2024-03-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2024-03-20,14:00,America/New_York,14:00,2024-03-20,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm
+BoE,2024-03-21,12:00,Europe/London,08:00,2024-03-21,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2024-04-11,14:15,Europe/Berlin,08:15,2024-04-11,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+BoJ,2024-04-26,12:00,Asia/Tokyo,23:00,2024-04-25,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2024-05-01,14:00,America/New_York,14:00,2024-05-01,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm
+BoE,2024-05-09,12:00,Europe/London,07:00,2024-05-09,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2024-06-06,14:15,Europe/Berlin,08:15,2024-06-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+FOMC,2024-06-12,14:00,America/New_York,14:00,2024-06-12,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm
+BoJ,2024-06-14,12:00,Asia/Tokyo,23:00,2024-06-13,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2024-06-20,12:00,Europe/London,07:00,2024-06-20,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2024-07-18,14:15,Europe/Berlin,08:15,2024-07-18,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+BoJ,2024-07-31,12:00,Asia/Tokyo,23:00,2024-07-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2024-07-31,14:00,America/New_York,14:00,2024-07-31,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm
+BoE,2024-08-01,12:00,Europe/London,07:00,2024-08-01,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2024-09-12,14:15,Europe/Berlin,08:15,2024-09-12,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+FOMC,2024-09-18,14:00,America/New_York,14:00,2024-09-18,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm
+BoE,2024-09-19,12:00,Europe/London,07:00,2024-09-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2024-09-20,12:00,Asia/Tokyo,23:00,2024-09-19,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2024-10-17,14:15,Europe/Berlin,08:15,2024-10-17,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+BoJ,2024-10-31,12:00,Asia/Tokyo,23:00,2024-10-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2024-11-07,12:00,Europe/London,07:00,2024-11-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2024-11-07,14:00,America/New_York,14:00,2024-11-07,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm
+ECB,2024-12-12,14:15,Europe/Berlin,08:15,2024-12-12,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2024/html/index_include.en.html
+FOMC,2024-12-18,14:00,America/New_York,14:00,2024-12-18,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm
+BoE,2024-12-19,12:00,Europe/London,07:00,2024-12-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2024-12-19,12:00,Asia/Tokyo,22:00,2024-12-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2025-01-24,12:00,Asia/Tokyo,22:00,2025-01-23,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2025-01-29,14:00,America/New_York,14:00,2025-01-29,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm
+ECB,2025-01-30,14:15,Europe/Berlin,08:15,2025-01-30,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoE,2025-02-06,12:00,Europe/London,07:00,2025-02-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-03-06,14:15,Europe/Berlin,08:15,2025-03-06,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoJ,2025-03-19,12:00,Asia/Tokyo,23:00,2025-03-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2025-03-19,14:00,America/New_York,14:00,2025-03-19,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm
+BoE,2025-03-20,12:00,Europe/London,08:00,2025-03-20,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-04-17,14:15,Europe/Berlin,08:15,2025-04-17,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoJ,2025-05-01,12:00,Asia/Tokyo,23:00,2025-04-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2025-05-07,14:00,America/New_York,14:00,2025-05-07,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm
+BoE,2025-05-08,12:00,Europe/London,07:00,2025-05-08,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-06-05,14:15,Europe/Berlin,08:15,2025-06-05,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoJ,2025-06-17,12:00,Asia/Tokyo,23:00,2025-06-16,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2025-06-18,14:00,America/New_York,14:00,2025-06-18,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm
+BoE,2025-06-19,12:00,Europe/London,07:00,2025-06-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-07-24,14:15,Europe/Berlin,08:15,2025-07-24,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+FOMC,2025-07-30,14:00,America/New_York,14:00,2025-07-30,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm
+BoJ,2025-07-31,12:00,Asia/Tokyo,23:00,2025-07-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoE,2025-08-07,12:00,Europe/London,07:00,2025-08-07,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-09-11,14:15,Europe/Berlin,08:15,2025-09-11,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+FOMC,2025-09-17,14:00,America/New_York,14:00,2025-09-17,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm
+BoE,2025-09-18,12:00,Europe/London,07:00,2025-09-18,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2025-09-19,12:00,Asia/Tokyo,23:00,2025-09-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+FOMC,2025-10-29,14:00,America/New_York,14:00,2025-10-29,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm
+BoJ,2025-10-30,12:00,Asia/Tokyo,23:00,2025-10-29,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+ECB,2025-10-30,14:15,Europe/Berlin,09:15,2025-10-30,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoE,2025-11-06,12:00,Europe/London,07:00,2025-11-06,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+FOMC,2025-12-10,14:00,America/New_York,14:00,2025-12-10,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm
+BoE,2025-12-18,12:00,Europe/London,07:00,2025-12-18,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2025-12-18,14:15,Europe/Berlin,08:15,2025-12-18,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html
+BoJ,2025-12-19,12:00,Asia/Tokyo,22:00,2025-12-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm
+BoJ,2026-01-23,12:00,Asia/Tokyo,22:00,2026-01-22,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+FOMC,2026-01-28,14:00,America/New_York,14:00,2026-01-28,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm
+BoE,2026-02-05,12:00,Europe/London,07:00,2026-02-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2026-02-05,14:15,Europe/Berlin,08:15,2026-02-05,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+FOMC,2026-03-18,14:00,America/New_York,14:00,2026-03-18,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm
+BoE,2026-03-19,12:00,Europe/London,08:00,2026-03-19,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2026-03-19,12:00,Asia/Tokyo,23:00,2026-03-18,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+ECB,2026-03-19,14:15,Europe/Berlin,09:15,2026-03-19,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+BoJ,2026-04-28,12:00,Asia/Tokyo,23:00,2026-04-27,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+FOMC,2026-04-29,14:00,America/New_York,14:00,2026-04-29,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm
+BoE,2026-04-30,12:00,Europe/London,07:00,2026-04-30,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2026-04-30,14:15,Europe/Berlin,08:15,2026-04-30,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+ECB,2026-06-11,14:15,Europe/Berlin,08:15,2026-06-11,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+BoJ,2026-06-16,12:00,Asia/Tokyo,23:00,2026-06-15,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+FOMC,2026-06-17,14:00,America/New_York,14:00,2026-06-17,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm
+BoE,2026-06-18,12:00,Europe/London,07:00,2026-06-18,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+ECB,2026-07-23,14:15,Europe/Berlin,08:15,2026-07-23,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+FOMC,2026-07-29,14:00,America/New_York,14:00,2026-07-29,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm
+BoE,2026-07-30,12:00,Europe/London,07:00,2026-07-30,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2026-07-31,12:00,Asia/Tokyo,23:00,2026-07-30,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+ECB,2026-09-10,14:15,Europe/Berlin,08:15,2026-09-10,Y,Y,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+FOMC,2026-09-16,14:00,America/New_York,14:00,2026-09-16,Y,Y,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+BoE,2026-09-17,12:00,Europe/London,07:00,2026-09-17,Y,N,N,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
+BoJ,2026-09-18,12:00,Asia/Tokyo,23:00,2026-09-17,Y,N,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+FOMC,2026-10-28,14:00,America/New_York,14:00,2026-10-28,Y,N,Y,calendar page,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+ECB,2026-10-29,14:15,Europe/Berlin,09:15,2026-10-29,Y,N,Y,,https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html
+BoJ,2026-10-30,12:00,Asia/Tokyo,23:00,2026-10-29,Y,Y,Y,time approximate (midday JST),https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
+BoE,2026-11-05,12:00,Europe/London,07:00,2026-11-05,Y,Y,Y,,https://www.bankofengland.co.uk/monetary-policy (MPC voting history spreadsheet)
