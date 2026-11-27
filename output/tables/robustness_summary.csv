@@ -1,0 +1,29 @@
+variant,bank,pair,EP_main,EP_variant,EP_verdict,S1_main,S1_variant,S1_verdict
+R1 New York close,ECB,EURUSD,0.8872,0.8805,holds,4.3522,4.0228,holds
+R1 New York close,BoJ,USDJPY,0.1302,0.1849,holds,2.7469,10.1092,holds
+R1 New York close,BoE,GBPUSD,0.2444,-0.0591,weakens,-0.3449,-6.6906,holds
+R1 New York close,combined,all,0.0838,0.2959,holds,-2.2669,4.3019,weakens
+R2 no BFIX,FOMC,EURUSD,-0.7883,-0.8429,holds,-14.4264,-19.6341,holds
+R2 no BFIX,FOMC,USDJPY,0.0901,0.2094,holds,-6.1613,-6.0335,holds
+R2 no BFIX,FOMC,GBPUSD,-0.2664,-0.4539,holds,-8.2603,-14.8716,holds
+R2 no BFIX,FOMC,pooled,-0.3276,-0.3727,holds,-9.6574,-13.6491,holds
+R2 no BFIX,ECB,EURUSD,0.8872,0.2312,weakens,4.3522,-7.5547,weakens
+R2 no BFIX,BoJ,USDJPY,0.1302,0.0397,weakens,2.7469,-0.8287,weakens
+R2 no BFIX,BoE,GBPUSD,0.2444,-0.0133,weakens,-0.3449,-1.6639,holds
+R2 no BFIX,combined,all,0.0838,-0.099,weakens,-2.2669,-7.0274,holds
+R3 median baseline,FOMC,EURUSD,-0.7883,-1.1002,holds,-14.4264,-14.4264,unchanged (no baseline)
+R3 median baseline,FOMC,USDJPY,0.0901,-0.2202,weakens,-6.1613,-6.1613,unchanged (no baseline)
+R3 median baseline,FOMC,GBPUSD,-0.2664,-0.5452,holds,-8.2603,-8.2603,unchanged (no baseline)
+R3 median baseline,FOMC,pooled,-0.3276,-0.6275,holds,-9.6574,-9.6574,unchanged (no baseline)
+R3 median baseline,ECB,EURUSD,0.8872,0.6502,holds,4.3522,4.3522,unchanged (no baseline)
+R3 median baseline,BoJ,USDJPY,0.1302,-0.1557,weakens,2.7469,2.7469,unchanged (no baseline)
+R3 median baseline,BoE,GBPUSD,0.2444,-0.1531,weakens,-0.3449,-0.3449,unchanged (no baseline)
+R3 median baseline,combined,all,0.0838,-0.2141,weakens,-2.2669,-2.2669,unchanged (no baseline)
+R4 from 2010,FOMC,EURUSD,-0.7883,-0.7553,holds,-14.4264,-10.3744,holds
+R4 from 2010,FOMC,USDJPY,0.0901,0.1358,holds,-6.1613,-6.0716,holds
+R4 from 2010,FOMC,GBPUSD,-0.2664,-0.0909,weakens,-8.2603,-4.4202,holds
+R4 from 2010,FOMC,pooled,-0.3276,-0.2468,holds,-9.6574,-6.9628,holds
+R4 from 2010,ECB,EURUSD,0.8872,1.0291,holds,4.3522,6.1003,holds
+R4 from 2010,BoJ,USDJPY,0.1302,0.0839,holds,2.7469,-1.4621,weakens
+R4 from 2010,BoE,GBPUSD,0.2444,0.2924,holds,-0.3449,-1.8778,holds
+R4 from 2010,combined,all,0.0838,0.1611,holds,-2.2669,-2.1739,holds
