@@ -1,0 +1,7 @@
+pair,comparison,convention,EP_norm_bank,EP_norm_FOMC,difference,ci_lo,ci_hi,excludes_zero
+EURUSD,ECB - FOMC,cal,0.8882,-0.7859,1.6741,0.6357,2.8703,True
+EURUSD,ECB - FOMC,bus,1.1143,-0.2348,1.3492,0.5451,2.2265,True
+USDJPY,BoJ - FOMC,cal,0.1275,0.0894,0.0381,-0.775,0.8531,False
+USDJPY,BoJ - FOMC,bus,0.4126,0.4461,-0.0335,-0.6514,0.5985,False
+GBPUSD,BoE - FOMC,cal,-0.0637,-0.2648,0.2012,-0.6524,1.0522,False
+GBPUSD,BoE - FOMC,bus,0.2251,0.0275,0.1977,-0.4217,0.8073,False
