@@ -23,6 +23,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import trial_log
 
 COLORS = {"FOMC": "#1f4e79", "ECB": "#2e8b57", "BoJ": "#c0392b", "BoE": "#8e44ad", "combined": "black"}
 M_GRID = [0, 0.5, 1, 1.5, 2, 3]
@@ -149,28 +150,37 @@ def figures(s1, be, conv):
     plt.close(fig)
 
 
-def log_trials(t3):
-    path = config.DOCS / "trial_log.csv"
-    log = pd.read_csv(path) if path.exists() and path.stat().st_size > 0 else pd.DataFrame(
-        columns=["date", "phase", "variant", "description", "result"])
-    new = pd.DataFrame([{"date": date.today().isoformat(), "phase": "Phase 8",
-                         "variant": f"{r['strategy']} ({r['convention']})",
-                         "description": "D10/D11 straddle sale at bid, held to expiry",
-                         "result": f"trades={r['trades']}; mean={r['mean_bp']:.2f}bp; sharpe_annual={r['sharpe_annual']:.2f}"}
-                        for _, r in t3.iterrows() if r["trades"] > 0])
-    log = log[~((log["phase"] == "Phase 8") & log["variant"].isin(new["variant"]))]
-    pd.concat([log, new], ignore_index=True).to_csv(path, index=False)
+def trial_rows(s1, s2, conv):
+    """One trial-log row per strategy variant backtested (roadmap 15.1)."""
+    snap = f"bgnl, {conv}"
+    rows = []
+    for (bank, pair), g in s1.groupby(["bank", "pair"]):
+        rows.append({"description": f"S1 {bank} {pair}", "snapshot": snap, "pnl": g["pnl"]})
+    for bank, g in s1.groupby("bank"):
+        rows.append({"description": f"S1 {bank} all pairs", "snapshot": snap, "pnl": g["pnl"]})
+    rows.append({"description": "S1 combined", "snapshot": snap, "pnl": s1["pnl"]})
+    for pair, g in s2.groupby("pair"):
+        rows.append({"description": f"S2 {pair}", "snapshot": snap, "pnl": g["pnl"], "exclusions": "clean days (D7)"})
+    for name, g in [("combined", s1)] + list(s1.groupby("bank")):
+        for m in M_GRID:
+            if m == 1:
+                continue   # m = 1 is the bid, already logged above
+            prem = g["premium_mid"] - m * (g["premium_mid"] - g["premium"])
+            rows.append({"description": f"S1 {name}" if name == "combined" else f"S1 {name} all pairs",
+                         "snapshot": snap, "cost_multiplier": m, "pnl": prem - 1e4 * g["payoff"]})
+    return rows
 
 
 def main():
     rng = np.random.default_rng(config.RANDOM_SEED)
     primary = config.PRIMARY_TAU
-    t3s, svs, bes, s1_primary = [], [], [], None
+    t3s, svs, bes, s1_primary, trials = [], [], [], None, []
     for conv in ("cal", "bus"):
         t3, s1, s2 = table3(conv)
         t3s.append(t3)
         svs.append(s1_vs_s2(s1, s2, conv, rng))
         bes.append(breakeven(s1, conv))
+        trials += trial_rows(s1, s2, conv)
         if conv == primary:
             s1_primary = s1
     t3, sv, be = pd.concat(t3s), pd.concat(svs), pd.concat(bes)
@@ -184,7 +194,7 @@ def main():
     be.round(4).to_csv(config.TABLES / "breakeven.csv", index=False)
     tail.round(4).to_csv(config.TABLES / "tail_losses.csv", index=False)
     figures(s1_primary, be, primary)
-    log_trials(t3)
+    n_trials = trial_log.record(trials)
 
     pd.set_option("display.width", 230)
     cols = ["strategy", "trades", "mean_bp", "median_bp", "hit_rate", "sd_bp", "sharpe_trade", "sharpe_annual", "skew",
@@ -200,7 +210,7 @@ def main():
     print(f"\n10 largest S1 losses ({primary}):")
     print(tail.drop(columns="description").round(4).to_string(index=False))
     print(f"\nSaved table3_trading.csv, s1_vs_s2.csv, breakeven.csv, tail_losses.csv, fig5, fig6; "
-          f"{len(t3)} variants logged in docs/trial_log.csv")
+          f"trial log now holds {n_trials} variants (docs/trial_log.csv)")
 
 
 if __name__ == "__main__":

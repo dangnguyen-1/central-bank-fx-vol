@@ -1,0 +1,11 @@
+group,statistic,actual,placebo_mean,placebo_p5,placebo_p95,p_value,events_used
+FOMC,mean EP / base IV,-0.3276,0.0422,-0.1674,0.2281,0.996,185
+FOMC,mean S1 P&L (bp),-9.6574,3.9704,-1.013,8.5859,1.0,185
+ECB,mean EP / base IV,0.8872,0.0328,-0.213,0.2494,0.0,74
+ECB,mean S1 P&L (bp),4.3522,1.8841,-3.5661,6.7157,0.222,74
+BoJ,mean EP / base IV,0.1302,0.0068,-0.2094,0.1954,0.15,152
+BoJ,mean S1 P&L (bp),2.7469,3.434,-1.2737,7.9971,0.606,152
+BoE,mean EP / base IV,0.2444,0.2461,0.0262,0.4459,0.532,60
+BoE,mean S1 P&L (bp),-0.3449,3.7675,-1.3981,8.8938,0.913,60
+combined,mean EP / base IV,0.0838,0.0553,-0.0627,0.1666,0.344,471
+combined,mean S1 P&L (bp),-2.2669,3.4437,0.8769,5.9744,1.0,471
