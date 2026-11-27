@@ -48,7 +48,7 @@ STATEMENT = re.compile(r"(?:pressreleases/monetary|press/monetary/)(\d{8}[a-z])\
 OLD_STATEMENT = re.compile(r"boarddocs/press/monetary/\d{4}/(\d{8})/")   # pre-2008 address format
 STATEMENT_PDF = re.compile(r"files/monetary(\d{8})a1\.pdf")
 PRESSCONF = re.compile(r"fomcpres+conf(\d{8})\.htm")
-PROJ = re.compile(r"fomcproj(?:tabl|table)(\d{8})|fomcminutes(\d{8})ep\.htm")
+PROJ = re.compile(r"fomcproj(?:tabl|table)(\d{8})|fomcminutes(\d{8})ep\.htm|FOMC(\d{8})SEP(?:compilation|key)")
 RELEASE_TIME = re.compile(r"For\s+release\s+at\s+(\d{1,2}):(\d{2})\s*([ap])\.?\s*m\.?\s*(E[SD]T)?", re.I)
 
 
