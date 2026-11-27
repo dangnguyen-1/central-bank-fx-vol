@@ -13,3 +13,10 @@
 - June 27-28, 2007: no statement link on the 2007 yearly page; added manually (decision 2007-06-28, 14:15).
 - Release-time rule (roadmap 3.3) used for 76 rows where the statement page gives no time, mostly 2007-2012 scheduled meetings. For four unscheduled actions (2007-08-10, 2007-08-17, 2008-01-22, 2008-03-11) the rule time (14:15) is not the true time (e.g. 2008-01-22 was 08:30). Unscheduled actions are excluded under D5 and both windows around each are marked not clean, so their exact times do not affect any estimate.
 - Unscheduled entries include notation votes with press releases in 2020 (19, 23, 31 March; 27 August, revised long-run strategy statement); treated as unscheduled central bank actions for D7.
+
+## ECB calendar (data/external/meetings_ecb.csv)
+- Built by src/calendars_ecb.py on 2026-11-27 from the ECB's year lists of monetary policy decisions (press/govcdec/mopo/<YEAR>/html/index_include.en.html) and of all press releases. Decisions named ecb.mpYYMMDD (from about April 2017) or prYYMMDD (before; accepted only from the decisions-only list).
+- 198 rows: 194 scheduled (12 a year 2007-2014, monthly including August; 8 a year from 2015; 2006 from October only; 2026 has 7, December being after the frozen end date), 4 unscheduled.
+- Times: 13:45 CET until 2022-07-20, 14:15 from 2022-07-21 (roadmap 8.1). info_meeting = Y in March, June, September, December (staff projections). press_conference = Y for every scheduled decision.
+- Unscheduled: 2008-10-08 (coordinated cut, 13:00 CET; listed by the ECB among decisions, relabelled), 2010-05-10 (Securities Markets Programme), 2020-03-18 (PEPP), 2022-06-15 (ad hoc meeting). Times of the last three are approximate; both windows around each unscheduled action are marked not clean, so exact times do not affect estimates. Only ECB actions are listed; joint actions announced by other central banks (e.g. coordinated swap lines) are covered only where they appear in a bank's own calendar.
+- Extra pr-named releases on decision days from April 2017 on (e.g. 2020-04-30, 2022-07-21) are ignored: they accompany decisions already in the calendar.
