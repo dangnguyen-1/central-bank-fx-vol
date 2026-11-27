@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import plotting
 
 BANKS = ["FOMC", "ECB", "BoJ", "BoE"]
 
@@ -165,8 +166,7 @@ def figure(pl):
             if c == 0:
                 ax.set_ylabel(stat, fontsize=9)
     fig.suptitle("Placebo distributions (1,000 repetitions); red line: actual", fontsize=11)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig7_placebo.png", dpi=150)
+    plotting.save(fig, "fig7_placebo.png")
     plt.close(fig)
 
 

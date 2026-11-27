@@ -6,7 +6,7 @@ Usage, from the repo root:
 
 Sample: eligible events, London close (bgnl), decision date before 2024-01-01 (holdout excluded, D12).
 Primary convention from the time-convention test (config.PRIMARY_TAU). Variances in bp^2 (x 1e8).
-Outputs: output/figures/fig1_event_vol_path.png, fig2_vol_series.png, fig3_multiples.png, fig4_implied_vs_realized.png
+Outputs: output/figures/fig1_event_vol_path.png, explore_vol_series.png, explore_multiples.png, explore_implied_vs_realized.png
          output/tables/summary_by_bank_pair.csv, clean_day_stats.csv
 """
 
@@ -17,6 +17,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import plotting
 
 BP2 = 1e8
 COLORS = {"FOMC": "#1f4e79", "ECB": "#2e8b57", "BoJ": "#c0392b", "BoE": "#8e44ad"}
@@ -55,8 +56,7 @@ def fig1_event_path(ev, wins, conv):
     ax.set_ylabel("Overnight vol / baseline vol")
     ax.set_title("Overnight implied vol around central bank meetings (London close)")
     ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig1_event_vol_path.png", dpi=150)
+    plotting.save(fig, "fig1_event_vol_path.png")
     plt.close(fig)
     return paths
 
@@ -73,8 +73,7 @@ def fig2_series(ev, wins):
         ax.set_ylabel(f"{pair} vol (%)")
         ax.legend(fontsize=7, ncol=6, loc="upper right")
     axes[0].set_title("Overnight and 1-month implied vol, London close; dots: eligible meeting windows")
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig2_vol_series.png", dpi=150)
+    plotting.save(fig, "explore_vol_series.png")
     plt.close(fig)
 
 
@@ -89,8 +88,7 @@ def fig3_multiples(ev, conv):
         ax.axvline(1, color="grey", ls="--", lw=0.8)
         ax.set_title(f"{bank}: median M = {m.median():.2f} (n={len(m)})", fontsize=9)
         ax.set_xlabel("Event multiple M (capped at 20)")
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig3_multiples.png", dpi=150)
+    plotting.save(fig, "explore_multiples.png")
     plt.close(fig)
 
 
@@ -108,8 +106,7 @@ def fig4_scatter(ev, conv):
         ax.set_title(bank, fontsize=9)
         ax.set_xlabel("Implied event move (bp)")
     axes[0].set_ylabel("Realized |R| (bp)")
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig4_implied_vs_realized.png", dpi=150)
+    plotting.save(fig, "explore_implied_vs_realized.png")
     plt.close(fig)
 
 

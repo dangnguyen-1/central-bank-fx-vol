@@ -19,6 +19,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import plotting
 
 GROUPS = [("FOMC", "EURUSD"), ("FOMC", "USDJPY"), ("FOMC", "GBPUSD"), ("FOMC", "pooled"),
           ("ECB", "EURUSD"), ("BoJ", "USDJPY"), ("BoE", "GBPUSD")]
@@ -111,8 +112,7 @@ def figure(pt):
         ax.set_title(title, fontsize=10)
         ax.set_ylabel("Ordinary days of implied variance")
     axes[0].legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig4_by_period.png", dpi=150)
+    plotting.save(fig, "fig4_by_period.png")
     plt.close(fig)
 
 

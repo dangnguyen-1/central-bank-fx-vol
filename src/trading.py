@@ -23,6 +23,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import plotting
 from src import trial_log
 
 COLORS = {"FOMC": "#1f4e79", "ECB": "#2e8b57", "BoJ": "#c0392b", "BoE": "#8e44ad", "combined": "black"}
@@ -132,8 +133,7 @@ def figures(s1, be, conv):
     ax.set_ylabel("Cumulative P&L (bp of notional)")
     ax.set_title(f"S1: selling overnight straddles before central bank meetings ({conv}, at the bid)")
     ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig5_cumulative_pnl.png", dpi=150)
+    plotting.save(fig, "fig5_cumulative_pnl.png")
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(7, 4.2))
@@ -145,8 +145,7 @@ def figures(s1, be, conv):
     ax.set_ylabel("Mean P&L per trade (bp)")
     ax.set_title(f"S1 breakeven cost ({conv})")
     ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig6_breakeven.png", dpi=150)
+    plotting.save(fig, "fig6_breakeven.png")
     plt.close(fig)
 
 

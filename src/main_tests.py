@@ -23,6 +23,7 @@ import numpy as np
 import pandas as pd
 
 import config
+from src import plotting
 
 BP2 = 1e8
 PIP = {"EURUSD": 1e-4, "GBPUSD": 1e-4, "USDJPY": 1e-2}
@@ -150,8 +151,7 @@ def figures(t1, ev, conv):
     ax.set_ylabel("Ordinary days of implied variance")
     ax.set_title(f"Implied vs realized event variance, normalized (95% bootstrap intervals, {conv})")
     ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig2_eiv_erv.png", dpi=150)
+    plotting.save(fig, "fig2_eiv_erv.png")
     plt.close(fig)
 
     fig, axes = plt.subplots(1, 4, figsize=(14, 3.8))
@@ -166,8 +166,7 @@ def figures(t1, ev, conv):
         ax.set_title(f"{bank} (n={len(g)})", fontsize=9)
         ax.set_xlabel("Implied event move (bp)")
     axes[0].set_ylabel("Realized |R| (bp)")
-    fig.tight_layout()
-    fig.savefig(config.FIGURES / "fig3_implied_vs_realized.png", dpi=150)
+    plotting.save(fig, "fig3_implied_vs_realized.png")
     plt.close(fig)
 
 
