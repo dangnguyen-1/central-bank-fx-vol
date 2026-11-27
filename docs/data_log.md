@@ -6,3 +6,10 @@
 - Date range: 2006-09-01 to 2026-11-17 (frozen end date, D1). Vol and spot: 5,273 weekday rows each, no gaps or duplicate dates. BFIX: one row per calendar day from 2006-09-01, values from 2007-02-28.
 - Non-trading days: BFIX pulled with calendar days and Bloomberg's default fill (previous value), so weekends and holidays repeat the last fixing (e.g. EUR F100 on 2019-12-25 equals 2019-12-24). Vol and spot carry genuine thin quotes on holidays such as 25 December and 1 January (not copies of the previous day). Handled as in D3 and D6.
 - Snapshot-time records (TRADING_DAY_END_TIME_EOD) and DES screenshots: [to be added, or stated as a limitation].
+
+## FOMC calendar (data/external/meetings_fomc.csv)
+- Built by src/calendars_fomc.py on 2026-11-27 from federalreserve.gov: yearly pages fomchistorical<YEAR>.htm (2007-2020; entries labeled "Meeting", "Conference Call", "(unscheduled)" or "(notation vote)") and fomccalendars.htm (2021-2026). Only entries with a policy statement or press release are kept; release times read from each statement page ("For release at ...").
+- 170 statements: 158 scheduled, 12 unscheduled. 8 scheduled meetings in every year 2007-2025 except 2020 (7: the 17-18 March meeting was replaced by the unscheduled 15 March meeting). 2026 has 7 (December 2026 is after the frozen end date).
+- June 27-28, 2007: no statement link on the 2007 yearly page; added manually (decision 2007-06-28, 14:15).
+- Release-time rule (roadmap 3.3) used for 76 rows where the statement page gives no time, mostly 2007-2012 scheduled meetings. For four unscheduled actions (2007-08-10, 2007-08-17, 2008-01-22, 2008-03-11) the rule time (14:15) is not the true time (e.g. 2008-01-22 was 08:30). Unscheduled actions are excluded under D5 and both windows around each are marked not clean, so their exact times do not affect any estimate.
+- Unscheduled entries include notation votes with press releases in 2020 (19, 23, 31 March; 27 August, revised long-run strategy statement); treated as unscheduled central bank actions for D7.
