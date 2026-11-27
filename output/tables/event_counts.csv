@@ -1,0 +1,10 @@
+source,bank,pair,events,fomc_1230,fomc_clock_change,no_window,overlap,weekend_or_holiday_span,foreign_holiday,missing_data,insufficient_baseline,eligible_main,eligible_holdout
+bgn,BoE,GBPUSD,192,0,0,0,89,2,0,0,0,83,18
+bgn,BoJ,USDJPY,206,0,0,0,23,2,0,0,0,161,20
+bgn,ECB,EURUSD,186,0,0,0,87,0,0,0,0,81,18
+bgnl,BoE,GBPUSD,192,0,0,0,110,2,0,0,0,71,9
+bgnl,BoJ,USDJPY,206,0,0,0,31,2,0,0,0,154,19
+bgnl,ECB,EURUSD,186,0,0,0,95,0,0,0,0,74,17
+bgnl,FOMC,EURUSD,155,8,24,0,54,0,2,0,0,62,5
+bgnl,FOMC,GBPUSD,155,8,24,0,54,0,0,0,0,64,5
+bgnl,FOMC,USDJPY,155,8,24,0,54,0,5,0,0,59,5

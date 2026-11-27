@@ -59,3 +59,10 @@
 - Ratio of mean Friday to mean Monday-Thursday London-close overnight vol: median 0.612 across pairs and years (IQR 0.587-0.642); by pair EURUSD 0.608, GBPUSD 0.611, USDJPY 0.627. 58 of 60 pair-years below 0.75; highest USDJPY 2014 (0.782) and 2008 (0.754); none at or above 0.85.
 - DECISION (pre-registered rule): calendar-day convention (tau = 1/365) primary; business-day results reported alongside (D4).
 - The ratio is slightly above the pure calendar-day value of 0.577 (sqrt(1/3)), consistent with some weekend variance. It does not support the Bloomberg help desk remark that Friday overnight vols are elevated relative to midweek.
+
+## Event dataset (src/events.py, roadmap 10.2-10.3), built 2026-11-27
+- One row per scheduled meeting per measured pair and source, 2007-06-01 to 2026-11-17: FOMC 155 per pair, ECB 186, BoE 192, BoJ 206 (London close).
+- Window placement verified: every event's window is snapped on the decision date (FOMC) or the previous business day (ECB, BoE, BoJ), matching roadmap 3.5. 27 BoJ announcements fall after midnight New York (late Tokyo releases) and correctly use the previous business day's window.
+- Exclusions, London close (D6): FOMC 8 at 12:30 and 24 in clock-change weeks per pair; overlaps BoE 110, ECB 95, FOMC 54 per pair, BoJ 31; weekend/holiday spans 2 each for BoE and BoJ; foreign holidays 2-5 for the FOMC; no missing data or insufficient baselines.
+- Overlaps are mostly ECB-BoE same-Thursday meetings (63 shared windows, monthly cycles to 2015) and BoE announcements on the Thursday after a Wednesday FOMC (21). Reported separately as double events (D8).
+- Eligible main sample (London close): 484 pair-events (FOMC 185 across three pairs, ECB 74, BoE 71, BoJ 154); holdout: FOMC 15, ECB 17, BoE 9, BoJ 19.
