@@ -65,7 +65,7 @@ def next_fixing(d, fixing_days):
 
 def events_in(start, end, times, labels):
     """Labels of events with start < time <= end (times sorted)."""
-    lo = np.searchsorted(times, np.datetime64(start.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)), side="right")
+    lo = np.searchsorted(times, np.datetime64(start.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)), side="left")
     hi = np.searchsorted(times, np.datetime64(end.astimezone(ZoneInfo("UTC")).replace(tzinfo=None)), side="right")
     return labels[lo:hi]
 
@@ -153,7 +153,7 @@ def build_windows(pair, source, daily, meetings, releases, holidays_by_ccy, cloc
 
 def window_for(ann_dt, windows):
     """The window with snapshot < announcement <= expiry, or None."""
-    hit = windows[(windows["snap_dt"] < ann_dt) & (ann_dt <= windows["expiry_dt"])]
+    hit = windows[(windows["snap_dt"] <= ann_dt) & (ann_dt <= windows["expiry_dt"])]
     return hit.iloc[0] if len(hit) else None
 
 

@@ -115,7 +115,6 @@ def test_fomc_1400_in_clock_change_week_is_flagged():
     assert clock[date(2019, 3, 20)] == "14:00"
     flags = W.event_flags("FOMC", ann, win, clock)
     assert flags["fomc_clock_change"]
-    assert win is None or win["snap_date"] != date(2019, 3, 20)   # 14:00 is not after a 14:00 snapshot
 
 
 def test_fomc_1230_is_flagged():
@@ -173,3 +172,12 @@ def test_unscheduled_action_flags_windows_inside_and_on_its_date():
     assert date(2020, 3, 2) in flagged          # its expiry date is the action's date
     assert date(2020, 3, 4) not in flagged
     assert not w[w["snap_date"] == date(2020, 3, 3)]["clean"].iloc[0]
+
+
+def test_event_after_fomc_at_clock_change_snapshot_is_an_overlap():
+    # 16 March 2016: FOMC 14:00 at the 14:00 clock-change snapshot; BoE 17 March 12:00 London (08:00 NY)
+    rows = [("FOMC", "2016-03-16", "14:00", "America/New_York", "Y"), ("BoE", "2016-03-17", "12:00", "Europe/London", "Y")]
+    m, w, clock = setup("2016-03-14", "2016-03-18", rows, pair="GBPUSD")
+    ann, win = window_of(m, w, "BoE")
+    assert win["snap_date"] == date(2016, 3, 16) and win["snap_time_ny"] == "14:00"
+    assert W.event_flags("BoE", ann, win, clock).get("overlap_FOMC")

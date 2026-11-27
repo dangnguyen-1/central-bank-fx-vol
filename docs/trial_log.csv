@@ -1,1 +1,29 @@
 date,phase,variant,description,result
+2026-11-27,Phase 8,S1 BoE GBPUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=60; mean=-0.34bp; sharpe_annual=-0.02
+2026-11-27,Phase 8,S1 BoJ USDJPY (cal),"D10/D11 straddle sale at bid, held to expiry",trades=152; mean=2.75bp; sharpe_annual=0.17
+2026-11-27,Phase 8,S1 ECB EURUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=74; mean=4.35bp; sharpe_annual=0.25
+2026-11-27,Phase 8,S1 FOMC EURUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=62; mean=-14.43bp; sharpe_annual=-0.43
+2026-11-27,Phase 8,S1 FOMC GBPUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=64; mean=-8.26bp; sharpe_annual=-0.32
+2026-11-27,Phase 8,S1 FOMC USDJPY (cal),"D10/D11 straddle sale at bid, held to expiry",trades=59; mean=-6.16bp; sharpe_annual=-0.22
+2026-11-27,Phase 8,S1 BoE all pairs (cal),"D10/D11 straddle sale at bid, held to expiry",trades=60; mean=-0.34bp; sharpe_annual=-0.02
+2026-11-27,Phase 8,S1 BoJ all pairs (cal),"D10/D11 straddle sale at bid, held to expiry",trades=152; mean=2.75bp; sharpe_annual=0.17
+2026-11-27,Phase 8,S1 ECB all pairs (cal),"D10/D11 straddle sale at bid, held to expiry",trades=74; mean=4.35bp; sharpe_annual=0.25
+2026-11-27,Phase 8,S1 FOMC all pairs (cal),"D10/D11 straddle sale at bid, held to expiry",trades=185; mean=-9.66bp; sharpe_annual=-0.57
+2026-11-27,Phase 8,S1 combined (cal),"D10/D11 straddle sale at bid, held to expiry",trades=471; mean=-2.27bp; sharpe_annual=-0.24
+2026-11-27,Phase 8,S2 EURUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=2532; mean=1.33bp; sharpe_annual=0.54
+2026-11-27,Phase 8,S2 GBPUSD (cal),"D10/D11 straddle sale at bid, held to expiry",trades=2528; mean=-1.52bp; sharpe_annual=-0.56
+2026-11-27,Phase 8,S2 USDJPY (cal),"D10/D11 straddle sale at bid, held to expiry",trades=2437; mean=1.67bp; sharpe_annual=0.59
+2026-11-27,Phase 8,S1 BoE GBPUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=60; mean=9.28bp; sharpe_annual=0.48
+2026-11-27,Phase 8,S1 BoJ USDJPY (bus),"D10/D11 straddle sale at bid, held to expiry",trades=152; mean=14.65bp; sharpe_annual=0.87
+2026-11-27,Phase 8,S1 ECB EURUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=74; mean=15.53bp; sharpe_annual=0.89
+2026-11-27,Phase 8,S1 FOMC EURUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=62; mean=-2.86bp; sharpe_annual=-0.09
+2026-11-27,Phase 8,S1 FOMC GBPUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=64; mean=1.76bp; sharpe_annual=0.07
+2026-11-27,Phase 8,S1 FOMC USDJPY (bus),"D10/D11 straddle sale at bid, held to expiry",trades=59; mean=7.02bp; sharpe_annual=0.25
+2026-11-27,Phase 8,S1 BoE all pairs (bus),"D10/D11 straddle sale at bid, held to expiry",trades=60; mean=9.28bp; sharpe_annual=0.48
+2026-11-27,Phase 8,S1 BoJ all pairs (bus),"D10/D11 straddle sale at bid, held to expiry",trades=152; mean=14.65bp; sharpe_annual=0.87
+2026-11-27,Phase 8,S1 ECB all pairs (bus),"D10/D11 straddle sale at bid, held to expiry",trades=74; mean=15.53bp; sharpe_annual=0.89
+2026-11-27,Phase 8,S1 FOMC all pairs (bus),"D10/D11 straddle sale at bid, held to expiry",trades=185; mean=1.89bp; sharpe_annual=0.11
+2026-11-27,Phase 8,S1 combined (bus),"D10/D11 straddle sale at bid, held to expiry",trades=471; mean=9.09bp; sharpe_annual=0.95
+2026-11-27,Phase 8,S2 EURUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=2532; mean=8.64bp; sharpe_annual=3.43
+2026-11-27,Phase 8,S2 GBPUSD (bus),"D10/D11 straddle sale at bid, held to expiry",trades=2528; mean=5.89bp; sharpe_annual=2.15
+2026-11-27,Phase 8,S2 USDJPY (bus),"D10/D11 straddle sale at bid, held to expiry",trades=2437; mean=9.58bp; sharpe_annual=3.31

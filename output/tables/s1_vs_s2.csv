@@ -1,0 +1,7 @@
+pair,convention,S1_trades,S2_trades,S1_mean_bp,S2_mean_bp,difference_bp,ci_lo,ci_hi,excludes_zero
+EURUSD,cal,136,2532,-4.2086,1.3304,-5.539,-15.4917,3.1274,False
+USDJPY,cal,211,2437,0.256,1.6728,-1.4168,-8.4623,5.3867,False
+GBPUSD,cal,124,2528,-4.4303,-1.5173,-2.913,-11.307,5.0268,False
+EURUSD,bus,136,2532,7.1466,8.6358,-1.4892,-11.1581,7.04,False
+USDJPY,bus,211,2437,12.5162,9.5799,2.9364,-4.4111,9.9432,False
+GBPUSD,bus,124,2528,5.3997,5.8866,-0.4869,-8.9033,7.7488,False
