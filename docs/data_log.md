@@ -66,3 +66,8 @@
 - Exclusions, London close (D6): FOMC 8 at 12:30 and 24 in clock-change weeks per pair; overlaps BoE 110, ECB 95, FOMC 54 per pair, BoJ 31; weekend/holiday spans 2 each for BoE and BoJ; foreign holidays 2-5 for the FOMC; no missing data or insufficient baselines.
 - Overlaps are mostly ECB-BoE same-Thursday meetings (63 shared windows, monthly cycles to 2015) and BoE announcements on the Thursday after a Wednesday FOMC (21). Reported separately as double events (D8).
 - Eligible main sample (London close): 484 pair-events (FOMC 185 across three pairs, ECB 74, BoE 71, BoJ 154); holdout: FOMC 15, ECB 17, BoE 9, BoJ 19.
+
+## Exploratory analysis (src/explore.py, roadmap 11), run 2026-11-27
+- Main sample: 484 eligible pair-events, London close, calendar convention.
+- Sanity checks (11.3): mean M above 1 for every bank-pair (1.68-2.62; medians 1.16-1.99); clean-day premium IV - RV positive for every pair (cal: EURUSD 985, USDJPY 1,290, GBPUSD 927 bp^2). Both pass.
+- Figure 1: day-0 overnight vol / baseline vol 1.30 (BoJ), 1.31 (BoE), 1.36 (FOMC), 1.53 (ECB). Dips at days -3 and +2 (0.6-0.8) for FOMC, ECB and BoE are Friday windows (Wednesday-snapshot events), consistent with the Friday ratio of 0.61; the BoJ, meeting on varying weekdays, shows none.
